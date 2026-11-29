@@ -1,0 +1,3673 @@
+{
+	"date": "2026-11-29",
+	"creneau": "12h",
+	"collecte_le": "2026-11-29T14:07:56.389Z",
+	"exemple": false,
+	"articles": [
+		{
+			"id": "guardian-monde-015b3467",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Almost 25% of Tory voters will back Labour to block Reform, survey finds",
+			"url": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
+			"publie_le": "2026-11-29T14:03:55.000Z",
+			"resume": "Compass report argues Burnham can unite a highly volatile electorate with ‘shared progressive vision’ Nearly a quarter of Conservative voters are willing to switch to Labour to block Reform UK, according to a study that shows how important tactical voting is expected to be at the next election. The survey by the leftwing group Compass shows 22% of Tory voters say they would vote Labour in a two-w…",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lacroix-6af19207",
+			"source_id": "lacroix",
+			"media": "La Croix",
+			"titre": "Exposition : au Musée de l’homme, les drogues entre remèdes et poisons",
+			"url": "https://www.la-croix.com/culture/exposition-au-musee-de-l-homme-les-drogues-entre-remedes-et-poisons-20261129",
+			"publie_le": "2026-11-29T14:03:00.000Z",
+			"resume": "Du café matinal aux champignons hallucinogènes, le Musée de l’homme, à Paris, explore les relations que l’humanité entretient depuis des millénaires avec les substances psychoactives.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "humanite-1065ff22",
+			"source_id": "humanite",
+			"media": "L'Humanité",
+			"titre": "En Israël, le dernier coup de poker de Benyamin Netanyahou : un gouvernement de rotation",
+			"url": "https://www.humanite.fr/monde/benyamin-netanyahou/en-israel-le-dernier-coup-de-poker-de-benyamin-netanyahou-un-gouvernement-de-rotation",
+			"publie_le": "2026-11-29T14:00:35.000Z",
+			"resume": "Le premier ministre sortant a opéré un revirement et proposé un gouvernement d’union nationale et de rotation à son adversaire, Gadi Eisenkot samedi 28 novembre. Les deux responsables politiques ont entamé des tractations politiques dès ce dimanche matin.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "air-journal-e97fdd33",
+			"source_id": "air-journal",
+			"media": "Air Journal",
+			"titre": "Air India renforce l’intégration opérationnelle avec Air India Express, sans fusionner les deux marques",
+			"url": "https://www.air-journal.fr/2026-11-29-air-india-renforce-lintegration-operationnelle-avec-air-india-express-sans-fusionner-les-deux-marques-5279392.html",
+			"publie_le": "2026-11-29T14:00:24.000Z",
+			"resume": "Air India et sa filiale low cost Air India Express prévoient de renforcer leur coopération afin de faire face à la hausse des coûts et aux difficultés opérationnelles. Les deux compagnies du groupe indien Tata devraient partager davantage de fonctions support, tout en conservant leurs certificats d’opérateur aérien (AOC), leurs marques et leurs modèles économiques […]",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-b948b59b",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
+			"url": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
+			"publie_le": "2026-11-29T14:00:14.000Z",
+			"resume": "Liberal figures point to disciplined focus on unity and economic fears amid Labor concern that inflation a sore point for Albanese government Beleaguered federal Liberals say Jess Wilson’s victory in Victoria provides a playbook for Angus Taylor at the next election, insisting a relentless focus on voters’ economic concerns and party competence is required to challenge a Labor party severely woun…",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-b4332e16",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "Christophe Blain : \"Blueberry, c'est mon doudou\"",
+			"url": "https://www.franceinfo.fr/replay-radio/l-invite-culture/christophe-blain-blueberry-c-est-mon-doudou_8250463.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T14:00:02.000Z",
+			"resume": "Blueberry revient une deuxième fois sous le crayon de Christophe Blain. Avec Joann Sfar au scénario, le dessinateur fait revivre le personnage mythique de la bande dessinée. Dans \"Les Hommes de non-justice\" (Dargaud), il reste fidèle à l'esprit originel tout en accentuant une dimension féministe.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-une-7fc1add6",
+			"source_id": "lemonde-une",
+			"media": "Le Monde",
+			"titre": "Les Suisses favorables à un assouplissement des règles encadrant les exportations d’armes",
+			"url": "https://www.lemonde.fr/international/article/2026/11/29/les-suisses-favorable-a-un-assouplissement-des-regles-encadrant-les-exportations-d-armes_6816319_3211.html",
+			"publie_le": "2026-11-29T13:52:48.000Z",
+			"resume": "Cet assouplissement doit, selon ses partisans, préserver la compétitivité de l’industrie suisse de défense.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-8f5eff34",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "Présidentielle 2027 : \"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
+			"url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T13:45:49.000Z",
+			"resume": "La campagne du RN est marquée par des accusations visant son président Jordan Bardella, soupçonné d'être l'auteur d'écrits antisémites, et par des révélations sur de possibles \"fuites\" au profit du parti.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "aljazeera-2e61b211",
+			"source_id": "aljazeera",
+			"media": "Al Jazeera",
+			"titre": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+			"url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+			"publie_le": "2026-11-29T13:40:35.000Z",
+			"resume": "Saudi-led coalition spokesman Turki al-Maliki says the 'best solution is the political solution'.",
+			"langue": "en",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-8d4aa51e",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "Législatives en Espagne: «Le taux de participation va déterminer l'issue de ce scrutin»",
+			"url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261129-l%C3%A9gislatives-en-espagne-le-taux-de-participation-va-d%C3%A9terminer-l-issue-de-ce-scrutin",
+			"publie_le": "2026-11-29T13:31:25.000Z",
+			"resume": "C'est le jour J pour les élections législatives anticipées en Espagne. Les socialistes du Premier ministre sortant Pedro Sanchez sont à traine dans les sondages. S'oriente-t-on vers une « remontada » ou vers une victoire de l'opposition qui a plutôt le vent en poupe ? Le politologue Mathieu Petithomme, maître de conférences en science politique à l’université de Franche-Comté, spécialiste de l’Es…",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-une-281d5b5d",
+			"source_id": "lemonde-une",
+			"media": "Le Monde",
+			"titre": "EN DIRECT, élections en Espagne : 45,7 % de participation à 14 heures, selon le ministère de l’intérieur",
+			"url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-45-7-de-participation-a-14-heures-selon-le-ministere-de-l-interieur_6816331_3210.html",
+			"publie_le": "2026-11-29T13:28:20.000Z",
+			"resume": "Lors des dernières élections générales, en 2023, le taux de participation s’élevait à 40,84 % à la même heure. Il avait atteint 53,1 % à 18 heures.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "aljazeera-61734535",
+			"source_id": "aljazeera",
+			"media": "Al Jazeera",
+			"titre": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+			"url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
+			"publie_le": "2026-11-29T13:26:13.000Z",
+			"resume": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lacroix-b3deb9d4",
+			"source_id": "lacroix",
+			"media": "La Croix",
+			"titre": "« Filmer après Assad » sur Arte : le passé syrien face caméra",
+			"url": "https://www.la-croix.com/culture/filmer-apres-assad-sur-arte-le-passe-syrien-face-camera-20261129",
+			"publie_le": "2026-11-29T13:21:22.000Z",
+			"resume": "Un documentaire de vingt-cinq minutes, disponible sur arte.tv et diffusé sur Arte samedi 5 décembre 2026 à 18 h 50, revient sur la renaissance de l’industrie audiovisuelle en Syrie, deux ans après la chute de Bachar Al Assad. Une porte d’entrée sur l’ensemble de la société.",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-311198e7",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "\"En dessous de 5 degrés, on a 40 % d'autonomie en moins\" : quand nos batteries prennent froid",
+			"url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/en-dessous-de-5-degres-on-a-40-d-autonomie-en-moins-quand-nos-batteries-prennent-froid_8305791.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T13:20:34.000Z",
+			"resume": "Avec la chute des températures, les utilisateurs de batteries électriques se trouvent pénalisés. Leur autonomie est diminuée à cause du froid. Il faut donc être plus prévoyant pour éviter de tomber en panne.",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "lacroix-eb5538f3",
+			"source_id": "lacroix",
+			"media": "La Croix",
+			"titre": "Face à l’IA, Sibyle Veil, patronne de Radio France, appelle à « sauver le soldat Réel »",
+			"url": "https://www.la-croix.com/culture/face-a-l-ia-sibyle-veil-patronne-de-radio-france-appelle-a-sauver-le-soldat-reel-20261129",
+			"publie_le": "2026-11-29T13:17:10.000Z",
+			"resume": "Sibyle Veil, patronne de Radio France, s’inquiète dans son livre Civilisation, pour notre souveraineté cognitive de la désagrégation de notre société. Elle plaide pour la préservation de l’audiovisuel public, outil commun vital.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-10497bda",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+			"url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+			"publie_le": "2026-11-29T13:16:20.000Z",
+			"resume": "Bank analysis suggests two elements of Andy Burnham’s deal will add 0.16% to GDP by 2040 compared with government claim of 0.34% Andy Burnham’s EU reset deal is likely to generate about half the economic benefit the government claims, according to a leading City bank. After a landmark agreement with Brussels this month, the prime minister said the reset would cut costs for businesses, keep prices…",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "aljazeera-b0398090",
+			"source_id": "aljazeera",
+			"media": "Al Jazeera",
+			"titre": "Sudan’s disappeared: Displacement and detentions tear families apart",
+			"url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+			"publie_le": "2026-11-29T13:14:03.000Z",
+			"resume": "Thousands of Sudanese have gone missing in a war that has divided the country.",
+			"langue": "en",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-c3796b4b",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Philippines : Rodrigo Duterte, le «shérif» de la guerre antidrogue, dans le box des accusés à la CPI",
+			"url": "https://www.liberation.fr/international/asie-pacifique/philippines-rodrigo-duterte-le-sherif-de-la-guerre-antidrogue-dans-le-box-des-accuses-a-la-cpi-20261129_NSLXBDENO5FMDLRQKMSHUMT2UU/",
+			"publie_le": "2026-11-29T13:08:00.000Z",
+			"resume": "L’ancien président doit comparaître à partir du lundi 30 novembre devant la Cour pénale internationale à La Haye. Il est poursuivi pour crimes contre l’humanité dans le cadre de sa sanglante campagne contre les toxicomanes et les dealers entre 2011 et 2019.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-f7806893",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "Ces cités que l’on croyait perdues : Polonnaruwa, la capitale oubliée des rois du Sri Lanka",
+			"url": "https://www.futura-sciences.com/sciences/actualites/archeologie-ces-cites-on-croyait-perdues-polonnaruwa-capitale-oubliee-rois-sri-lanka-137776/#xtor%3DRSS-8",
+			"publie_le": "2026-11-29T13:03:49.000Z",
+			"resume": "Au cœur du Sri Lanka, les ruines de Polonnaruwa racontent l’histoire d’une capitale royale qui connut son apogée il y a près de neuf siècles. Palais, sanctuaires et gigantesques ouvrages hydrauliques témoignent encore de la puissance d’un royaume qui transforma cette région sèche en un paysage...",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-4ebaaef3",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont constaté leurs \"profondes divergences\" lors de négociations en vue de former un gouvernement",
+			"url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T13:01:06.000Z",
+			"resume": "Gadi Eisenkot avait récemment affirmé qu'il refusait de partager le pouvoir avec son rival. Les tractations se sont achevées dimanche sans annonce d'accord gouvernemental.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-25b25b3a",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont constaté leurs \"profondes divergences\" lors de négociations en vue de former un gouvernement",
+			"url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T13:01:06.000Z",
+			"resume": "Gadi Eisenkot avait récemment affirmé qu'il refusait de partager le pouvoir avec son rival. Les tractations se sont achevées dimanche sans annonce d'accord gouvernemental.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "air-journal-9dff49bf",
+			"source_id": "air-journal",
+			"media": "Air Journal",
+			"titre": "Séisme à Los Angeles : deux avions Delta remettent les gaz, des dégâts limités à l’aéroport LAX (vidéos)",
+			"url": "https://www.air-journal.fr/2026-11-29-seisme-a-los-angeles-deux-avions-delta-remettent-les-gaz-des-degats-limites-a-laeroport-lax-videos-5279468.html",
+			"publie_le": "2026-11-29T13:00:03.000Z",
+			"resume": "Un séisme de magnitude 5,0 survenu hier au large de Manhattan Beach a secoué la ville de Los Angeles et son aéroport international (LAX). Deux avions de Delta Air Lines ont interrompu leur approche par précaution, tandis que le terminal 7 a subi des dégâts limités, notamment des vitres brisées et une fuite d’eau. Une […]",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "aerobuzz-434d7279",
+			"source_id": "aerobuzz",
+			"media": "Aerobuzz",
+			"titre": "Le Vickers FAST4, un quadriplace hautes performances… aux ailes repliables !",
+			"url": "https://www.aerobuzz.fr/breves-aviation-generale/le-vickers-fast4-un-quadriplace-hautes-performances-aux-ailes-repliables/",
+			"publie_le": "2026-11-29T13:00:00.000Z",
+			"resume": "Dévoilé fin octobre, le FAST4 de Vickers Aircraft promet 235 kt en croisière et 1.300 NM d’autonomie. Ce projet de monomoteur en carbone mise aussi sur des ailes repliables pour réduire de moitié son encombrement au hangar. À défaut de vitesse démontrée, Vickers affiche des objectifs ambitieux pour son futur quadriplace : 235 kt (435 L’article Le Vickers FAST4, un quadriplace hautes performances……",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-355f590f",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "Elections législatives en Espagne : qui est Santiago Abascal, l'homme fort de l'extrême droite ?",
+			"url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T12:53:52.000Z",
+			"resume": "En Espagne, le Premier ministre Pedro Sánchez parviendra-t-il à se maintenir à la tête du pays ? Le verdict tombera dimanche 29 novembre dans la soirée après une journée de vote qui sera très observée partout en Europe. La droite est donnée favorite et pourrait s’allier avec l’extrême droite et la faire entrer dans le gouvernement.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-678570a6",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Élections législatives en Espagne : qui est Santiago Abascal, l'homme fort de l'extrême droite ?",
+			"url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T12:53:52.000Z",
+			"resume": "En Espagne, le Premier ministre Pedro Sánchez parviendra-t-il à se maintenir à la tête du pays ? Le verdict tombera dimanche 29 novembre dans la soirée après une journée de vote qui sera très observée partout en Europe. La droite est donnée favorite et pourrait s’allier avec l’extrême droite et la faire entrer dans le gouvernement.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "bbc-monde-ed7d5a59",
+			"source_id": "bbc-monde",
+			"media": "BBC News (Monde)",
+			"titre": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+			"url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+			"publie_le": "2026-11-29T12:51:56.000Z",
+			"resume": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-341e0dbc",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "🔴 Israël : Eisenkot met fin aux discussions avec Netanyahu, faute d’accord sur la formation d’un gouvernement",
+			"url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-nouveaux-pourparlers-entre-eisenkot-et-netanyahu-en-vue-d-une-coalition",
+			"publie_le": "2026-11-29T12:51:15.000Z",
+			"resume": "",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-une-11b11f50",
+			"source_id": "lemonde-une",
+			"media": "Le Monde",
+			"titre": "En Israël, de « profondes divergences » persistent entre Benyamin Nétanyahou et Gadi Eisenkot sur un gouvernement d’union",
+			"url": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-de-profondes-divergences-persistent-entre-benyamin-netanyahou-et-gadi-eisenkot-sur-un-gouvernement-d-union_6816327_3211.html",
+			"publie_le": "2026-11-29T12:47:58.000Z",
+			"resume": "Samedi soir, Benyamin Nétanyahou a proposé à Gadi Eisenkot de prendre le premier la tête d’un gouvernement d’union avant de lui céder la place. Après leur entretien dimanche, une réunion prévue entre les équipes de négociation des deux partis a été annulée, selon des médias israéliens.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "ouestfrance-eec869f1",
+			"source_id": "ouestfrance",
+			"media": "Ouest-France",
+			"titre": "Mike Love, chanteur des Beach Boys, est décédé : c’était l’avant-dernier membre du groupe californien encore vivant",
+			"url": "https://www.ouest-france.fr/culture/musiques/mike-love-chanteur-des-beach-boys-est-decede-cetait-lavant-dernier-membre-du-groupe-californien-encore-vivant-e6ff79ca-ebf0-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+			"publie_le": "2026-11-29T12:44:17.000Z",
+			"resume": "Avant le décès, ce samedi 28 novembre 2026, de Mike Love, 85 ans, avant dernier membre de la formation originale, le groupe californien continuait de tourner. Mais The Beach Boys avait annulé la plupart des concerts, ces derniers mois, en raison de l’état de santé de son chanteur.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-c9354c28",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "Frayeur à Los Angeles après un séisme de magnitude 5",
+			"url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/etats-unis-frayeur-a-los-angeles-apres-un-seisme-de-magnitude-5_8305767.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T12:42:21.000Z",
+			"resume": "Aux États-Unis, la côte ouest a été secouée, samedi 28 novembre au matin, par un séisme de magnitude 5. L’aéroport de Los Angeles a notamment été touché. Un avion a dû renoncer à s’y poser.",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-6626bfb0",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "Mike Love, chanteur et cofondateur des Beach Boys, est mort à 85 ans",
+			"url": "https://www.france24.com/fr/vid%C3%A9o/20261129-mike-love-chanteur-et-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans",
+			"publie_le": "2026-11-29T12:41:24.000Z",
+			"resume": "Mike Love, chanteur et cofondateur du groupe The Beach Boys, est décédé à l'âge de 85 ans, ont annoncé samedi des médias américains. Groupe californien culte de l'époque, les Beach Boys avaient popularisé, au début des années 1960, le surf rock et la culture de la glisse dans le monde entier, avec des titres emblématiques comme \"Good Vibrations\" ou \"Surfin' USA\".",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-18460c61",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "Israël : Netanyahu rencontre Eisenkot pour des négociations en vue d'une coalition",
+			"url": "https://www.france24.com/fr/vid%C3%A9o/20261129-isra%C3%ABl-netanyahu-rencontre-eisenkot-pour-des-n%C3%A9gociations-en-vue-d-une-coalition",
+			"publie_le": "2026-11-29T12:38:17.000Z",
+			"resume": "Le Premier ministre israélien sortant Benjamin Netanyahu a rencontré ce dimanche matin son rival Gadi Eisenkot pour des pourparlers en vue de former un gouvernement d'union nationale et sortir de l'impasse politique après des élections sans majorité. Notre correspondant Stéphane Amar nous en dit plus.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-3a0d0ec3",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "Élections législatives en Espagne : les bureaux de vote ont ouvert",
+			"url": "https://www.france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-les-bureaux-de-vote-ont-ouvert",
+			"publie_le": "2026-11-29T12:36:57.000Z",
+			"resume": "Les bureaux de vote ont ouvert à 09h (08h GMT) en Espagne pour les élections législatives convoquées par le Premier ministre Pedro Sanchez. Près de 39 millions d'électeurs sont appelés aux urnes. Notre envoyée spéciale Pauline Godart est à Madrid, où elle constate une participation élevée.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-89452c73",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "\"Je n'ai jamais vu ça\" : une péniche heurte un pont sur la Seine, à Paris",
+			"url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/je-n-ai-jamais-vu-ca-une-peniche-heurte-un-pont-sur-la-seine-a-paris_8305749.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T12:31:31.000Z",
+			"resume": "Samedi 28 novembre dans la soirée, à Paris, une péniche qui circulait sur la Seine a heurté le pont de Bir-Hakeim. La barge qui transportait du métal menaçait de couler à cause d’une brèche dans la coque.",
+			"langue": "fr",
+			"rubrique_suggeree": "ia",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-233c4854",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, plus de 45 ans après son décès",
+			"url": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T12:29:10.000Z",
+			"resume": "Une autopsie a été menée vendredi, a annoncé le parquet de Nanterre, qui attend les résultats des expertises toxicologiques.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-58c41ab4",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "\"Mon fils président\" : après \"À bicyclette !\", Mathias Mlekuz et Philippe Rebbot sont de retour sur les routes avec un jeune candidat à l'élection présidentielle",
+			"url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/mon-fils-president-apres-a-bicyclette-mathias-mlekuz-et-philippe-rebbot-sont-de-retour-sur-les-routes-avec-un-jeune-candidat-a-l-election-presidentielle_8302968.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T12:24:14.000Z",
+			"resume": "Mathias Mlekuz apporte sa touche de fantaisie à la campagne présidentielle avec un road-movie plein de drôlerie et de tendresse.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-89e1e096",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "\"Mon fils président\" : après \"À bicyclette !\", Mathias Mlekuz et Philippe Rebbot sont de retour sur les routes avec un jeune candidat à l'élection présidentielle",
+			"url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/mon-fils-president-apres-a-bicyclette-mathias-mlekuz-et-philippe-rebbot-sont-de-retour-sur-les-routes-avec-un-jeune-candidat-a-l-election-presidentielle_8302968.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T12:24:14.000Z",
+			"resume": "Mathias Mlekuz apporte sa touche de fantaisie à la campagne présidentielle avec un road-movie plein de drôlerie et de tendresse.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-2162f02b",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+			"url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+			"publie_le": "2026-11-29T12:23:02.000Z",
+			"resume": "Likud leader Netanyahu, who is fighting for political survival, has offered to rotate top job with main rival Gadi Eisenkot has met Benjamin Netanyahu, who is fighting for his political survival, to discuss a potential Israeli unity government with a rotation deal for the job of prime minister. Talks took place on Sunday morning, nearly three weeks after the president, Isaac Herzog, tasked Eisenk…",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "opex360-1b4ecb97",
+			"source_id": "opex360",
+			"media": "Zone Militaire (Opex360)",
+			"titre": "L’Ukraine commande des radars de surveillance aérienne Giraffe 1X à la Suède pour 450 millions d’euros",
+			"url": "https://www.opex360.com/2026/11/29/lukraine-commande-des-radars-de-surveillance-aerienne-giraffe-1x-a-la-suede-pour-450-millions-deuros/",
+			"publie_le": "2026-11-29T12:20:43.000Z",
+			"resume": "Après avoir annoncé, en septembre, la mise en service d’au moins l’un des deux avions de détection et de commandement aéroportés ASC 890 [encore appelés Saab 340 AEW&C] cédés par la Suède, l’Ukraine va renforcer ses capacités de surveillance aérienne en se procurant des radars Giraffe 1X pour 450 millions d’euros. C’est en effet ce... Cet article L’Ukraine commande des radars de surveillance aéri…",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "aljazeera-89ef133f",
+			"source_id": "aljazeera",
+			"media": "Al Jazeera",
+			"titre": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+			"url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
+			"publie_le": "2026-11-29T12:16:59.000Z",
+			"resume": "Supporters of ousted Prime Minister Sheikh Hasina clash with members of the governing BNP party.",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "aljazeera-c82c4e78",
+			"source_id": "aljazeera",
+			"media": "Al Jazeera",
+			"titre": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+			"url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
+			"publie_le": "2026-11-29T12:15:03.000Z",
+			"resume": "Spanish Prime Minister Pedro Sanches has cast his vote at a polling station in Madrid.",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lefigaro-une-3b1d58b2",
+			"source_id": "lefigaro-une",
+			"media": "Le Figaro",
+			"titre": "«Nous sommes prêts à une telle mesure» : Zelensky propose un cessez-le-feu sur la ligne de contact",
+			"url": "https://www.lefigaro.fr/international/nous-sommes-prets-a-une-telle-mesure-zelensky-propose-un-cessez-le-feu-sur-la-ligne-de-contact-20261129",
+			"publie_le": "2026-11-29T12:08:57.000Z",
+			"resume": "Le président ukrainien affirme cependant que Vladimir Poutine «ne veut pas se retirer de notre territoire» et voudra «aller plus loin».",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "aljazeera-3ab24310",
+			"source_id": "aljazeera",
+			"media": "Al Jazeera",
+			"titre": "Did Iran use Musk’s Starlink in attacks against US forces?",
+			"url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+			"publie_le": "2026-11-29T12:05:31.000Z",
+			"resume": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
+			"langue": "en",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "air-journal-12394d84",
+			"source_id": "air-journal",
+			"media": "Air Journal",
+			"titre": "Korean Air accusée de discrimination homophobe : un couple de même sexe ne peut pas cumuler ses miles",
+			"url": "https://www.air-journal.fr/2026-11-29-korean-air-accusee-de-discrimination-homophobe-un-couple-de-meme-sexe-ne-peut-pas-cumuler-ses-miles-5279451.html",
+			"publie_le": "2026-11-29T12:00:25.000Z",
+			"resume": "La Commission nationale des droits de l’homme de Corée du Sud (NHRCK) a jugé discriminatoire le refus de Korean Air d’autoriser un couple de même sexe, marié à l’étranger et résidant en Corée du Sud, à regrouper ses miles dans le programme de fidélité SkyPass. La compagnie aérienne conteste cette qualification et affirme que sa […]",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-une-a8af7581",
+			"source_id": "lemonde-une",
+			"media": "Le Monde",
+			"titre": "L’« humiliation » de Sanae Takaichi à Shenzhen illustre l’isolement diplomatique du Japon",
+			"url": "https://www.lemonde.fr/idees/article/2026/11/29/l-humiliation-de-sanae-takaichi-a-shenzhen-illustre-l-isolement-diplomatique-du-japon_6816338_3232.html",
+			"publie_le": "2026-11-29T12:00:09.000Z",
+			"resume": "Identifiée comme conservatrice, hostile à toute repentance historique et actrice d’un renouveau militariste, la première ministre japonaise se heurte à une dégradation des relations de son pays avec la Chine, à un durcissement des positions russes et à une distanciation américaine.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-1f792f6b",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
+			"url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
+			"publie_le": "2026-11-29T12:00:09.000Z",
+			"resume": "American Ascent led by ex-Heritage Foundation staffer who resigned amid antisemitism claims and funded by megadonor linked to 2020 election plot A new political nonprofit that aims to recruit “future statesmen” during what it calls America’s “cold civil war” is led by a former Heritage Foundation chief of staff who resigned amid antisemitism allegations. The group, called American Ascent, is chai…",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-0abdadab",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "Mort de Mike Love : cinq choses à savoir sur l'autre âme des Beach Boys",
+			"url": "https://www.franceinfo.fr/culture/musique/mike-love-l-autre-ame-des-beach-boys-cinq-choses-a-savoir-pour-comprendre-son-parcours_8305575.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T11:59:37.000Z",
+			"resume": "Parolier longtemps sous-estimé, le chanteur du groupe californien, décédé à l'âge de 85 ans, a contribué à bouleverser la pop dans les années 1960.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-a39dd022",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "Mort de Mike Love, l'autre âme des Beach Boys : cinq choses à savoir pour comprendre son parcours",
+			"url": "https://www.franceinfo.fr/culture/musique/mike-love-l-autre-ame-des-beach-boys-cinq-choses-a-savoir-pour-comprendre-son-parcours_8305575.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T11:59:37.000Z",
+			"resume": "Parolier longtemps sous-estimé, le chanteur du groupe californien, décédé à l'âge de 85 ans, a contribué à bouleverser la pop dans les années 1960.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-6c2176d2",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "L’Iran aurait utilisé la technologie Starlink développée par Elon Musk pour frapper des bases américaines au Moyen-Orient",
+			"url": "https://www.liberation.fr/international/moyen-orient/liran-aurait-utilise-la-technologie-starlink-developpee-par-elon-musk-pour-frapper-des-bases-americaines-au-moyen-orient-20261129_35U7XOS4H5A3DOEHVD4CIA5XUI/",
+			"publie_le": "2026-11-29T11:50:23.000Z",
+			"resume": "D’après une enquête du «Washington Post» publiée samedi, Téhéran s’est servi de Starlink pour bombarder à deux reprises au moins des militaires des Etats-Unis. Ce qui a rendu le milliardaire ultraconservateur «furieux».",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-c48ec693",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Le RN reste \"un parti refuge pour les identitaires\", selon le patron du Conseil représentatif des institutions juives de France",
+			"url": "https://www.franceinfo.fr/politique/front-national/le-rn-reste-un-parti-refuge-pour-les-identitaires-selon-le-patron-du-conseil-representatif-des-institutions-juives-de-france_8305545.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T11:44:30.000Z",
+			"resume": "D'après Yonathan Arfi, le parti d'extrême droite met la dénonciation de l'antisémitisme \"au service d'un agenda politique\".",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "opex360-03afd71f",
+			"source_id": "opex360",
+			"media": "Zone Militaire (Opex360)",
+			"titre": "La Direction générale de l’armement envisage d’utiliser des robots humanoïdes pour assurer la maintenance à bord des sous-marins",
+			"url": "https://www.opex360.com/2026/11/29/la-direction-generale-de-larmement-envisage-dutiliser-des-robots-humanoides-pour-assurer-la-maintenance-a-bord-des-sous-marins/",
+			"publie_le": "2026-11-29T11:26:57.000Z",
+			"resume": "Organisée en août dernier à Pékin, la seconde édition des Jeux mondiaux des robots humanoïdes a permis de mesurer les progrès extrêmement rapides réalisés en seulement un an dans le domaine de la robotique. Ainsi, un robot a battu le record d’Usain Bolt au 100 mètres alors que la meilleure machine avait mis 20 secondes... Cet article La Direction générale de l’armement envisage d’utiliser des rob…",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "aljazeera-42a16d6c",
+			"source_id": "aljazeera",
+			"media": "Al Jazeera",
+			"titre": "Reconstruction: How America rewrote the end of slavery",
+			"url": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
+			"publie_le": "2026-11-29T11:26:00.000Z",
+			"resume": "Deja Vu revisits the aftermath of the Civil War with Nikole Hannah-Jones: How was freedom stolen from Black Americans?",
+			"langue": "en",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-998d35c9",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Violents affrontements, sept policiers blessés, une enquête ouverte... Ce que l'on sait de la manifestation contre le banquet du Canon français à Biarritz",
+			"url": "https://www.franceinfo.fr/politique/violents-affrontements-sept-policiers-blesses-une-enquete-ouverte-ce-que-l-on-sait-de-la-manifestation-contre-le-banquet-du-canon-francais-a-biarritz_8305512.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T11:24:01.000Z",
+			"resume": "La manifestation contre le banquet du Canon français a dégénéré en affrontements avec les forces de l'ordre, samedi à Biarritz.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-94a86fb4",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Manille recherche des Philippins piégés par l’armée russe et envoyés combattre en Ukraine",
+			"url": "https://www.liberation.fr/international/asie-pacifique/manille-recherche-des-philippins-pieges-par-larmee-russe-et-envoyes-combattre-en-ukraine-20261129_WRMXGS5SAVFERKVPZSGDMBNTUE/",
+			"publie_le": "2026-11-29T11:18:45.000Z",
+			"resume": "Moscou aurait attiré des hommes en Russie grâce à de fausses offres d’emploi. Une méthode déjà utilisée pour enrôler des ressortissants africains.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-bfc51a75",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "« Une intelligence infinie » : pourquoi le grand rêve de la Silicon Valley de superintelligence artificielle se heurte aux lois de la physique",
+			"url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-intelligence-infinie-grand-reve-silicon-valley-superintelligence-artificielle-heurte-lois-physique-139659/#xtor%3DRSS-8",
+			"publie_le": "2026-11-29T11:17:37.000Z",
+			"resume": "Les entreprises de l’IA communiquent sans relâche sur l’arrivée imminente de l’AGI (Intelligence Artificielle Générale) et sur le danger qu’elle représente potentiellement. Cette schizophrénie apparente ne sert qu’un objectif : assurer leur domination technologique et économique. Leur stratégie...",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-059c7230",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Des Rafale dans le ciel de l’Alaska, un Etat américain aussi stratégique que vulnérable",
+			"url": "https://www.liberation.fr/international/amerique/des-rafale-dans-le-ciel-de-lalaska-un-etat-americain-aussi-strategique-que-vulnerable-20261129_DTOH4XNSXFDQZHMS62FPQUZN3M/",
+			"publie_le": "2026-11-29T11:15:17.000Z",
+			"resume": "Frontalier de la Russie mais séparé du reste des Etats-Unis, le 49e Etat est crucial pour la défense américaine. Attachée à maintenir la coopération avec ses alliés, l’US Air Force s’est entraînée au combat aérien et au ravitaillement conjoint avec les aviateurs français lors de la mission «Pégase».",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "air-journal-52fec740",
+			"source_id": "air-journal",
+			"media": "Air Journal",
+			"titre": "Devenir hôtesse de l’air ou steward : pourquoi l’anglais compte désormais plus que le certificat CCA",
+			"url": "https://www.air-journal.fr/2026-11-29-devenir-hotesse-de-lair-ou-steward-pourquoi-langlais-compte-desormais-plus-que-le-certificat-cca-5279446.html",
+			"publie_le": "2026-11-29T11:00:38.000Z",
+			"resume": "Selon les projections de l’Association du transport aérien international (IATA), le trafic aérien mondial devrait dépasser 5 milliards de passagers en 2026, soit 2,4 % de plus qu’en 2025, malgré la flambée du kérosène et la guerre au Moyen-Orient. Cette reprise pousse les compagnies aériennes à accélérer leurs recrutements de PNC (Personnel navigant commercial). Pour […]",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-une-b57f717f",
+			"source_id": "lemonde-une",
+			"media": "Le Monde",
+			"titre": "Loa Mercury s’affranchit des genres avec son premier album « Big Bang » entre chanson française et trap",
+			"url": "https://www.lemonde.fr/culture/article/2026/11/29/loa-mercury-s-affranchit-des-genres-avec-son-premier-album-big-bang-entre-chanson-francaise-et-trap_6816333_3246.html",
+			"publie_le": "2026-11-29T11:00:17.000Z",
+			"resume": "La chanteuse et pianiste de 32 ans cultive une pop alternative, où ses passions pour l’astronomie ou le Romantisme du XIXᵉ siècle lui servent à sonder la violence.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-2acd547e",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Who will reap the riches of the AI Gilded Age?",
+			"url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+			"publie_le": "2026-11-29T11:00:07.000Z",
+			"resume": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each. By Bloomberg’s count, ther…",
+			"langue": "en",
+			"rubrique_suggeree": "ia",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-ad018954",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
+			"url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+			"publie_le": "2026-11-29T11:00:06.000Z",
+			"resume": "The president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15m If the Republicans’ thumping rejection in the midterms was meant as a rebuke over voters’ fears about rising corruption, Donald Trump’s brazen actions over Nvidia suggest he was oblivious. Trump’s dramatic intervention to pressure the company’s board into reinstalling Jensen Huang…",
+			"langue": "en",
+			"rubrique_suggeree": "ia",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-69b4c33f",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Alexis Corbière appelle à une \"trêve générale\" à gauche \"jusqu'à la victoire totale\"",
+			"url": "https://www.franceinfo.fr/politique/la-france-insoumise/alexis-corbiere-appelle-a-une-treve-generale-a-gauche-jusqu-a-la-victoire-totale_8305626.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T11:00:03.000Z",
+			"resume": "Alexis Corbière, député de la 7e circonscription de Seine-Saint-Denis, fondateur de L’Après",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-57c41ba9",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "\"Mission info\" : comment améliorer sa lecture ?",
+			"url": "https://www.franceinfo.fr/culture/livres/mission-info-comment-ameliorer-sa-lecture_8303145.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T11:00:02.000Z",
+			"resume": "Chaque semaine, \"Mission info\", présenté par Myriam Bounafaa, Raphäl Yem et Elise Lambert, explore un sujet d'actualité pour les enfants de 7 à 11 ans. Cette semaine, Mission info s'intéresse à la lecture à l'occasion du Salon du livre et de la presse jeunesse qui se tient à Montreuil en Seine-Saint-Denis.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "lefigaro-une-8405a4b1",
+			"source_id": "lefigaro-une",
+			"media": "Le Figaro",
+			"titre": "Lounges d’hôtels, festivals, concerts en altitude… jour de fête à la montagne",
+			"url": "https://www.lefigaro.fr/voyages/montagne/lounges-d-hotels-festivals-concerts-en-altitude-jour-de-fete-a-la-montagne-20261129",
+			"publie_le": "2026-11-29T11:00:00.000Z",
+			"resume": "Pour être de la party, plus besoin d’être un oiseau de nuit. Restaurants, terrasses de cafés sont désormais les repères qui rythment de vibrantes journées à la neige.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-597e1c8b",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "«Tout le monde est porteur de culture» : à Rennes, l’Association Trans Musicales abat les murs du son",
+			"url": "https://www.liberation.fr/culture/musique/tout-le-monde-est-porteur-de-culture-a-rennes-lassociation-trans-musicales-abat-les-murs-du-son-20261129_X7ABHKB4YJAJZIIBHM4SXQ2S6U/",
+			"publie_le": "2026-11-29T10:59:39.000Z",
+			"resume": "La maison mère du festival du même nom, qui se tient du 2 au 6 décembre, mène des actions à l’année pour démocratiser l’accès à la musique, notamment dans les quartiers dits «prioritaires». Une démarche sociale à rebours des logiques commerciales, dans un contexte économique difficile.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-74bbd8ad",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen",
+			"url": "https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T10:51:31.000Z",
+			"resume": "Au cours de l'intervention, un policier a été \"blessé à la mâchoire\" et deux membres du service de sécurité du RN ont été \"légèrement blessés\", selon la préfecture de police de Paris.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "aljazeera-ec1e584e",
+			"source_id": "aljazeera",
+			"media": "Al Jazeera",
+			"titre": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+			"url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+			"publie_le": "2026-11-29T10:50:38.000Z",
+			"resume": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
+			"langue": "en",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "aerobuzz-d6f342a5",
+			"source_id": "aerobuzz",
+			"media": "Aerobuzz",
+			"titre": "Un corridor supersonique de 460 km à l’étude aux USA",
+			"url": "https://www.aerobuzz.fr/industrie/un-corridor-supersonique-de-460-km-a-letude-aux-usa/",
+			"publie_le": "2026-11-29T10:50:00.000Z",
+			"resume": "Deux spatioports américains veulent créer un corridor aérien de 250 milles nautiques pour les essais supersoniques et hypersoniques. Une lettre d’intention a été signée le 18 novembre 2026. Les premiers vols pourraient être confiés à des F-104 Starfighter, sous réserve des autorisations de la FAA. Faire voler des appareils à Mach 2 au-dessus du désert L’article Un corridor supersonique de 460 km…",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-407fed64",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "La recette de frango a passarinho d’Alessandra Montagne",
+			"url": "https://www.liberation.fr/lifestyle/gastronomie/la-recette-de-frango-a-passarinho-dalessandra-montagne-20261129_RWEJPS6USJGMJOTYTYZXDQQPME/",
+			"publie_le": "2026-11-29T10:45:00.000Z",
+			"resume": "Ce dimanche, on vous dévoile la recette du poulet frit à l’ail et au persil de la cheffe brésilienne Alessandra Montagne, qui a participé au concours culinaire organisé par «Libé» lors du festival la Grande Bouffe.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-b05436b4",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "Quintuplé pour le Sénégalais Abdallah Sima, héroïque avec Lens face à Angers",
+			"url": "https://www.france24.com/fr/%C3%A9missions/sports/20261129-quintupl%C3%A9-pour-le-s%C3%A9n%C3%A9galais-abdallah-sima-h%C3%A9ro%C3%AFque-avec-lens-face-%C3%A0-angers",
+			"publie_le": "2026-11-29T10:42:56.000Z",
+			"resume": "Menés 2-1, les Lensois ont pu compter sur un immense Abdallah Sima pour renverser le match et inscrire un premier quintuplé en Ligue 1 depuis 2014. Les Sang et Or se rassurent un peu et stoppent leur mauvaise série. De son côté, les leaders du PSG s'imposent 2-0 face à Lorient et consolident leur avance en tête du championnat.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-1cd49b99",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Spain voting in election that could put far right in power for first time since Franco",
+			"url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+			"publie_le": "2026-11-29T10:34:59.000Z",
+			"resume": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards are voting in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco Franco in 1975. Although the next election was not due until summer next year, Spain’s so…",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lefigaro-une-fe721bf6",
+			"source_id": "lefigaro-une",
+			"media": "Le Figaro",
+			"titre": "Horlogerie : un nouveau siècle d’audace créative",
+			"url": "https://www.lefigaro.fr/200ans/horlogerie-un-nouveau-siecle-d-audace-creative-20261129",
+			"publie_le": "2026-11-29T10:30:00.000Z",
+			"resume": "Au tournant de l’an 2000, l’horlogerie mécanique a connu un rebond inattendu. Radicaux et novateurs, les nouveaux venus ont rebattu les cartes.",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-d776dc38",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "En 1971, un astronaute emporte des graines d'arbres autour de la Lune. De retour sur Terre, elles sont devenues des arbres plantés partout aux États-Unis",
+			"url": "https://www.futura-sciences.com/sciences/actualites/espace-1971-astronaute-emporte-graines-arbres-autour-lune-retour-terre-elles-sont-devenues-arbres-plantes-partout-etats-unis-prf21-139387/#xtor%3DRSS-8",
+			"publie_le": "2026-11-29T10:29:37.000Z",
+			"resume": "Nous sommes le 31 janvier 1971 et Stuart Roosa s’apprête à décoller à bord d’Apollo 14, direction la Lune. Mais il ne voyage pas seul. Aux côtés de ses deux coéquipiers, Alan Shepard et Edgar Mitchell, l’astronaute emporte près de 500 graines d’arbres, soigneusement rangées dans son sac...",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-288f476b",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Marine Le Pen appelle les jeunes militants du RN à \"ne jamais se présenter comme des victimes\"",
+			"url": "https://www.franceinfo.fr/politique/front-national/marine-le-pen-appelle-les-jeunes-rn-a-ne-jamais-se-poser-en-victimes_8305524.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T10:28:44.000Z",
+			"resume": "Alors que la campagne du parti d'extrême droite est assombrie par plusieurs révélations impliquant ses dirigeants, la candidate à la présidentielle a exhorté son mouvement de jeunesse à ne pas \"tomber\" dans les \"provocations\".",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-dc2f91ba",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "Le Pakistan déploie des troupes en Arabie saoudite, les Houthis menacent les ports du royaume",
+			"url": "https://www.france24.com/fr/moyen-orient/20261129-en-direct-pakistan-d%C3%A9ploie-troupes-en-arabie-saoudite-houthis-menacent-ports-du-royaume-mer-rouge",
+			"publie_le": "2026-11-29T10:24:44.000Z",
+			"resume": "Le Pakistan ⁠a envoyé des troupes ​en Arabie saoudite samedi, a annoncé dimanche l'armée pakistanaise dans un communiqué. En parallèle, les Houthis du Yémen menacent de frapper les ports saoudiens sur la mer Rouge, dont celui de Jeddah, après que la coalition dirigée par l'Arabie saoudite a émis un avertissement appelant à évacuer le port yéménite de Ras Isa.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-0fbec90c",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Une «inflation inévitable» : le prix des produits de l’alimentaire va encore augmenter, avertit le gouvernement",
+			"url": "https://www.liberation.fr/economie/conso/une-inflation-inevitable-le-prix-des-produits-de-lalimentaire-va-encore-augmenter-avertit-le-gouvernement-20261129_CXH5SAO7PJFQ3BLTDG7HHJWSWE/",
+			"publie_le": "2026-11-29T10:23:33.000Z",
+			"resume": "Le ministre du Commerce alerte dans «la Tribune Dimanche» sur l’inflation dans le secteur alimentaire qui devrait atteindre 4 % début 2027. Les négociations annuelles entre distributeurs et industriels débutent mardi.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "aljazeera-7da30ccd",
+			"source_id": "aljazeera",
+			"media": "Al Jazeera",
+			"titre": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+			"url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+			"publie_le": "2026-11-29T10:19:27.000Z",
+			"resume": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
+			"langue": "en",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-ac9bbebd",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "Mike Love, cofondateur des Beach Boys, est mort à 85 ans",
+			"url": "https://www.franceinfo.fr/culture/mike-love-cofondateur-des-beach-boys-est-mort-a-85-ans_8305623.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T10:17:50.000Z",
+			"resume": "Mike Love, cofondateur des Beach Boys, est m*rt à l’âge de 85 ans, a annoncé son attachée de presse samedi 28 novembre. Fondé en 1961, le groupe californien avait popularisé la musique surf avec des tubes comme “Surfin’ USA” et “Fun, Fun, Fun”, devenant un symbole de la culture américaine.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "air-journal-4b3f4d09",
+			"source_id": "air-journal",
+			"media": "Air Journal",
+			"titre": "Sahara occidental : Ryanair épinglée pour avoir présenté Dakhla comme une « destination marocaine »",
+			"url": "https://www.air-journal.fr/2026-11-29-sahara-occidental-ryanair-epinglee-pour-avoir-presente-dakhla-comme-une-destination-marocaine-5279457.html",
+			"publie_le": "2026-11-29T10:00:51.000Z",
+			"resume": "L’Advertising Standards Authority (ASA) irlandaise a définitivement donné raison à l’eurodéputée Lynn Boylan, qui estimait que Ryanair induisait les voyageurs en erreur en présentant la desserte de Dakhla, au Sahara occidental, comme une « destination marocaine ». Le régulateur a jugé la publicité trompeuse et interdit sa republication sous sa forme actuelle. Une publicité jugée […]",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-culture-f1f2c833",
+			"source_id": "lemonde-culture",
+			"media": "Le Monde (Culture)",
+			"titre": "« Démocratiser le mécénat, c’est permettre à un commerçant, à un cabinet d’avocats ou à une PME de soutenir un projet culturel qu’aucun ne financerait seul »",
+			"url": "https://www.lemonde.fr/idees/article/2026/11/29/democratiser-le-mecenat-c-est-permettre-a-un-commercant-a-un-cabinet-d-avocats-ou-a-une-pme-de-soutenir-un-projet-culturel-qu-aucun-ne-financerait-seul_6816330_3232.html",
+			"publie_le": "2026-11-29T10:00:11.000Z",
+			"resume": "La proposition de Jean-Luc Mélenchon, à la tête de La France insoumise, de supprimer les avantages fiscaux attachés au mécénat culturel pénaliserait les associations, selon le consultant en politiques publiques Alexis Gibellini. Il plaide plutôt pour une mutualisation des dons par l’intermédiaire de fondations territoriales.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-a38991a4",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+			"url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+			"publie_le": "2026-11-29T10:00:06.000Z",
+			"resume": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are used by the Kremlin to “legitimise” its aggression. Speaking to the Guardian, Estonia’s prime minister, Kristen Michal, said he was optimistic…",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lefigaro-une-7798041a",
+			"source_id": "lefigaro-une",
+			"media": "Le Figaro",
+			"titre": "Sonam Wangchuk, l’homme qui marche sur les pas de Gandhi",
+			"url": "https://www.lefigaro.fr/international/sonam-wangchuk-l-homme-qui-marche-sur-les-pas-de-gandhi-20261129",
+			"publie_le": "2026-11-29T10:00:00.000Z",
+			"resume": "PORTRAIT - Cet ingénieur de formation, féru d’environnement et d’éducation, s’impose comme la figure morale du nord de l’Inde, à l’heure où l’Himalaya est de plus en plus exposé aux catastrophes climatiques.",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "aljazeera-533dfd58",
+			"source_id": "aljazeera",
+			"media": "Al Jazeera",
+			"titre": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
+			"url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
+			"publie_le": "2026-11-29T09:40:55.000Z",
+			"resume": "Voters across Spain are heading to the polls to decide future of PM Sanchez's government.",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-efbd5836",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "\"Quand on a une place, on la garde\" : à Strasbourg, le combat pour les bonnes places sur les marchés de Noël",
+			"url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/quand-on-a-une-place-on-la-garde-a-strasbourg-le-combat-pour-les-bonnes-places-sur-les-marches-de-noel_8273195.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T09:39:42.000Z",
+			"resume": "Les marchés de Noël représentent un rendez-vous incontournable pour les artisans. Mais tous ne parviennent pas à décrocher un emplacement et certains choisissent des marchés alternatifs.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-une-88365366",
+			"source_id": "lemonde-une",
+			"media": "Le Monde",
+			"titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky propose à nouveau d’arrêter les combats sur la ligne de front actuelle pour ouvrir des négociations",
+			"url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-volodymyr-zelensky-propose-a-nouveau-d-arreter-les-combats-sur-la-ligne-de-front-actuelle-pour-ouvrir-des-negociations_6816226_3210.html",
+			"publie_le": "2026-11-29T09:32:57.000Z",
+			"resume": "Dans un extrait diffusé dimanche 29 novembre par la chaîne Al Jazeera, le président ukrainien présente cette proposition comme un « très grand compromis » de la part de Kiev.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-93188db7",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "Autour de ses saisissantes broderies, Sandrine Torredemer invite six artistes à sa table \"Esmorzar\" installée à la Slow Galerie Luxembourg",
+			"url": "https://www.franceinfo.fr/culture/mode/autour-de-ses-saisissantes-broderies-sandrine-torredemer-invite-six-artistes-a-sa-table-esmorzar-installee-a-la-slow-galerie-luxembourg_8264030.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T09:31:02.000Z",
+			"resume": "Après une première carrière dans le domaine de l'urbanisme, Sandrine Torredemer se consacre à la broderie et construit un langage personnel nourri par le réemploi des matières.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-255a1ffd",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "\"Fatherland\" : le retour de Thomas Mann et de sa fille en Allemagne dans un road-movie déchirant du réalisateur polonais Pawel Pawlikowski avec Sandra Hüller",
+			"url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/fatherland-le-retour-de-thomas-mann-et-de-sa-fille-en-allemagne-dans-un-road-movie-dechirant-du-realisateur-polonais-pawel-pawlikowski-avec-sandra-huller_8301675.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T09:10:12.000Z",
+			"resume": "Le nouveau film de Pawel Pawlikowski pose un regard triste et ironique sur l'Allemagne, et plus largement sur l'Europe et le monde d'après-guerre.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "aljazeera-bec6f8e9",
+			"source_id": "aljazeera",
+			"media": "Al Jazeera",
+			"titre": "Saudi-led coalition strikes Houthi targets in Yemen",
+			"url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+			"publie_le": "2026-11-29T09:05:49.000Z",
+			"resume": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
+			"langue": "en",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-d560628f",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "Irak: la lutte contre le trafic de pétrole accroît la pression sur Téhéran",
+			"url": "https://www.rfi.fr/fr/moyen-orient/20261129-irak-la-lutte-contre-le-trafic-de-p%C3%A9trole-accro%C3%AEt-la-pression-sur-t%C3%A9h%C3%A9ran",
+			"publie_le": "2026-11-29T09:05:24.000Z",
+			"resume": "C'est une mise en garde mesurée, aux mots pesés, mais qui souligne tout de même la méfiance du régime iranien vis-à-vis des récentes actions du gouvernement irakien. Au nom d'une lutte contre la contrebande de pétrole, Bagdad a repris le contrôle de l'ensemble des postes frontières du pays, et fermé l'un d'entre eux avec l'Iran. Un conseiller du guide suprême iranien a répondu ce 28 novembre que…",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lefigaro-une-9ff541c6",
+			"source_id": "lefigaro-une",
+			"media": "Le Figaro",
+			"titre": "PMA : derrière le débat sur le diagnostic des embryons, un redoutable lobbying des industriels de la fertilité",
+			"url": "https://www.lefigaro.fr/actualite-france/pma-derriere-le-debat-sur-le-diagnostic-des-embryons-un-redoutable-lobbying-des-industriels-de-la-fertilite-20261129",
+			"publie_le": "2026-11-29T09:04:57.000Z",
+			"resume": "ENQUÊTE - Les députés débattront mercredi de l’autorisation d’un test génétique pour les embryons issus d’une FIV. Le Collectif BAMP!, principale association militant pour légaliser le DPI-A, est très largement financé par les groupes pharmaceutiques impliqués dans l’industrie de la PMA.",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "air-journal-9fe74024",
+			"source_id": "air-journal",
+			"media": "Air Journal",
+			"titre": "SWISS embauche des hôtesses et stewards… six mois après avoir payé des départs volontaires",
+			"url": "https://www.air-journal.fr/2026-11-29-swiss-embauche-des-hotesses-et-stewards-six-mois-apres-avoir-paye-des-departs-volontaires-5279449.html",
+			"publie_le": "2026-11-29T09:00:45.000Z",
+			"resume": "SWISS prévoit de recruter environ 700 hôtesses et stewards pour 2027, alors qu’elle avait proposé au printemps dernier des primes de départ pouvant atteindre 15 000 francs suisses à son personnel navigant commercial (PNC). La compagnie suisse nie toute contradiction et affirme que les deux mesures répondent à des besoins de planification différents. Un revirement […]",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-79d93066",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "The Body : une pétition pour retirer la série de Netflix",
+			"url": "https://www.franceinfo.fr/culture/the-body-une-petition-pour-retirer-la-serie-de-netflix_8303304.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T09:00:02.000Z",
+			"resume": "La série “The Body”, sortie le 11 novembre dernier sur la plateforme Netflix, ciblée par une pétition qui a recueilli plus de 200 000 signatures, et qui demande à la plateforme de streaming de retirer le programme. Les signataires lui reprochent de “blasphémer” et de “cibler la religion chrétienne”. Une série qui rejoint la liste des œuvres cinématographiques qui ont créé la polémique par leur su…",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "lefigaro-une-8e1dcfbf",
+			"source_id": "lefigaro-une",
+			"media": "Le Figaro",
+			"titre": "Dans son refuge de la Madrague, « Brigitte Bardot écrivait tous les jours à son armée d’amis anonymes »",
+			"url": "https://www.lefigaro.fr/culture/dans-son-refuge-de-la-madrague-brigitte-bardot-ecrivait-tous-les-jours-a-son-armee-d-amis-anonymes-20261129",
+			"publie_le": "2026-11-29T09:00:00.000Z",
+			"resume": "Dans le plus grand secret, l’actrice avait créé son propre « réseau social » très personnel. Tout passait par des lettres manuscrites, comme le raconte Wendy Bouchard dans son beau livre Bardot à fleur de mots.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "lefigaro-une-4b738049",
+			"source_id": "lefigaro-une",
+			"media": "Le Figaro",
+			"titre": "Appelez-moi Walt : spectacle intelligent sur l’ascension du créateur de Mickey",
+			"url": "https://www.lefigaro.fr/theatre/appelez-moi-walt-spectacle-intelligent-sur-l-ascension-du-createur-de-mickey-20261129",
+			"publie_le": "2026-11-29T09:00:00.000Z",
+			"resume": "Auteur, acteur et metteur en scène, Julien Baptist raconte le parcours du créateur de Blanche Neige et les Sept Nains. Précipitez-vous à l’Apollo Théâtre, à Paris.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-b31a8d96",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "Démence : ce complément vendu sans ordonnance contre l'arthrose inquiète les chercheurs",
+			"url": "https://www.futura-sciences.com/sante/actualites/complement-alimentaire-demence-ce-complement-vendu-ordonnance-arthrose-inquiete-chercheurs-k8p9-139673/#xtor%3DRSS-8",
+			"publie_le": "2026-11-29T09:00:00.000Z",
+			"resume": "Plus de 40 millions d'Américains consomment de la glucosamine régulièrement. Une étude publiée en septembre 2026 dans la revue Nature Metabolism vient pourtant jeter un sérieux doute sur l'innocuité de ce supplément très populaire. Pour certains profils à risque, la pilule pourrait accélérer le...",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-4ead1c1d",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "Entre désir et nostalgie: dans l’univers franco-tamoul de Pondichéry, avec la romancière Sunayana Panda",
+			"url": "https://www.rfi.fr/fr/culture/20261129-entre-d%C3%A9sir-et-nostalgie-dans-l-univers-franco-tamoul-de-pondich%C3%A9ry-avec-la-romanci%C3%A8re-sunayana-panda",
+			"publie_le": "2026-11-29T08:59:40.000Z",
+			"resume": "L’écrivaine indienne Sunayana Panda fête cette année le soixantième anniversaire de son installation à Pondichéry, sa ville d’adoption, dont elle connaît tous les coins et les recoins. C’est au cœur de ce pays tamoul, colonisé un temps par la France avant de retourner dans le giron indien, que la romancière campe ses romans et ses nouvelles. Les turbulences de l’Histoire y croisent les vacarmes d…",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-fcb952c9",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "Mike Love, chanteur et cofondateur des Beach Boys, le mythique groupe américain, est mort à l'âge de 85 ans",
+			"url": "https://www.franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T08:59:39.000Z",
+			"resume": "Né le 15 mars 1941 à Los Angeles, il avait cofondé les Beach Boys en 1961 avec ses cousins Brian, Carl et Dennis Wilson, ainsi que leur ami Al Jardine.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-d39ac565",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Guerre en Ukraine : la Russie assure avoir intercepté plus de 2 000 drones ce week-end",
+			"url": "https://www.liberation.fr/international/europe/la-russie-annonce-linterception-de-plus-de-1-200-drones-ukrainiens-20261128_QBLRYXCAGJBU7LMMNEUYS3LMI4/",
+			"publie_le": "2026-11-29T08:58:36.000Z",
+			"resume": "Kyiv a envoyé durant deux nuits consécutives des «véhicules aériens sans pilote» vers son voisin, selon Moscou.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-bfdacb00",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Alexis Corbière appelle à une \"trêve générale\" à gauche \"jusqu'à la victoire totale\" en 2027",
+			"url": "https://www.franceinfo.fr/elections/alexis-corbiere-appelle-a-une-treve-generale-a-gauche-jusqu-a-la-victoire-totale-en-2027_8305455.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T08:45:36.000Z",
+			"resume": "Le député de Seine-Saint-Denis, exclu de LFI en 2024, estime que la gauche ne pourra pas l'emporter en 2027 si elle ne se rassemble pas face à la menace d'une victoire du Rassemblement national.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lacroix-4694d826",
+			"source_id": "lacroix",
+			"media": "La Croix",
+			"titre": "Entreprises : les actionnaires peuvent-ils être acteurs de la transition écologique ?",
+			"url": "https://www.la-croix.com/economie/entreprises-les-actionnaires-peuvent-ils-etre-acteurs-de-la-transition-ecologique-20261129",
+			"publie_le": "2026-11-29T08:43:33.000Z",
+			"resume": "Sous l’impulsion des investisseurs institutionnels, comme la Caisse des dépôts et les compagnies d’assurances, les questions climatiques deviennent des critères de plus en plus importants pour les investissements. Même si tout est loin d’être parfait.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-c3d3e824",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "Manifestations féministes, tensions au Moyen-Orient, sommet européen : la semaine en images",
+			"url": "https://www.france24.com/fr/asie-pacifique/20261129-manifestations-f%C3%A9ministes-tensions-au-moyen-orient-sommet-europ%C3%A9en-la-semaine-en-images",
+			"publie_le": "2026-11-29T08:43:29.000Z",
+			"resume": "Retour sur les temps forts de l'actualité de la semaine écoulée et sur ses images les plus marquantes : manifestations à l'occasion de la Journée internationale pour l'élimination des violences à l'égard des femmes, tensions et escalade militaire au Moyen-Orient, sommet européen à Bruxelles et parade de Thanksgiving perturbée par une tempête à New York.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "bbc-monde-1af6f54f",
+			"source_id": "bbc-monde",
+			"media": "BBC News (Monde)",
+			"titre": "Why Spain's election is so important",
+			"url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+			"publie_le": "2026-11-29T08:41:47.000Z",
+			"resume": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-465a83c0",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "🔴 Espagne : les bureaux de vote ouvrent pour les législatives anticipées, l'extrême droite aux portes au pouvoir",
+			"url": "https://www.france24.com/fr/europe/20261128-espagne-les-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-ce-dimanche-pour-des-l%C3%A9gislatives-d%C3%A9cisives",
+			"publie_le": "2026-11-29T08:17:18.000Z",
+			"resume": "",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "bbc-monde-7ec6bd70",
+			"source_id": "bbc-monde",
+			"media": "BBC News (Monde)",
+			"titre": "Spaniards vote in general election with PM Sanchez in tight race",
+			"url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+			"publie_le": "2026-11-29T08:04:28.000Z",
+			"resume": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-c5edd747",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales",
+			"url": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T08:04:10.000Z",
+			"resume": "Fragilisé notamment par la crise du logement et deux catastrophes ferroviaires, le Premier ministre espagnol joue son avenir politique dimanche. La droite et l'extrême droite, en bonne posture dans les sondages, l'attaquent aussi sur sa politique migratoire.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "air-journal-7ec92f70",
+			"source_id": "air-journal",
+			"media": "Air Journal",
+			"titre": "American Airlines : deux Boeing 737-800 se percutent au sol à Washington-Ronald Reagan, un winglet arraché",
+			"url": "https://www.air-journal.fr/2026-11-29-american-airlines-deux-boeing-737-800-se-percutent-au-sol-a-washington-ronald-reagan-un-winglet-arrache-5279447.html",
+			"publie_le": "2026-11-29T08:00:50.000Z",
+			"resume": "Deux Boeing 737-800 d’American Airlines ont entré en contact au sol vendredi en fin de journée alors qu’ils roulaient vers le décollage à l’aéroport Ronald Reagan de Washington (DCA). Aucun blessé n’a été signalé, mais la Federal Aviation Administration (FAA) a ouvert une enquête. Le vol AA638, à destination de Dallas-Fort Worth, a heurté l’aile […]",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-f88326fc",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Soupçons de fuites au ministère de l'Intérieur : un proche de Marine Le Pen perquisitionné",
+			"url": "https://www.franceinfo.fr/politique/marine-le-pen/soupcons-de-fuites-au-ministere-de-l-interieur-un-proche-de-marine-le-pen-perquisitionne_8305491.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T08:00:42.000Z",
+			"resume": "Marine Le Pen et son coordinateur de programme présidentiel ont fait l'objet d'une perquisition vendredi 27 novembre. Les enquêteurs suspectent Ambroise de Rancourt d'être le destinataire d'une fuite supposée du ministère de l'Intérieur.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lacroix-f8b6a09f",
+			"source_id": "lacroix",
+			"media": "La Croix",
+			"titre": "Élections en Espagne : Vox, le parti d’extrême droite qui séduit de plus en plus de jeunes",
+			"url": "https://www.la-croix.com/international/elections-en-espagne-vox-le-parti-d-extreme-droite-qui-seduit-de-plus-en-plus-de-jeunes-20261127",
+			"publie_le": "2026-11-29T08:00:06.000Z",
+			"resume": "Le discours décomplexé du mouvement dirigé par Santiago Abascal remporte un franc succès auprès des jeunes désabusés vis-à-vis des partis traditionnels. Ce dimanche 29 novembre 2026, la droite et l’extrême droite peuvent espérer obtenir la majorité absolue des sièges aux élections législatives.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-culture-83714265",
+			"source_id": "lemonde-culture",
+			"media": "Le Monde (Culture)",
+			"titre": "Le peintre Adrien Fregosi célébré par deux expositions poignantes, à Grenoble et à Sète",
+			"url": "https://www.lemonde.fr/culture/article/2026/11/29/le-peintre-adrien-fregosi-celebre-par-deux-expositions-poignantes-a-grenoble-et-a-sete_6816322_3246.html",
+			"publie_le": "2026-11-29T08:00:05.000Z",
+			"resume": "Le Magasin-CNAC et le MIAM mettent à l’honneur l’artiste, qui fut très prolifique avant d’être emporté par la maladie en 2024, à l’âge de 43 ans.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-12323293",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "\"My Moon My Man\" : quand TikTok remet au goût du jour des anciens morceaux musicaux",
+			"url": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/my-moon-my-man-quand-tiktok-remet-au-gout-du-jour-des-anciens-morceaux-musicaux_8250526.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T08:00:04.000Z",
+			"resume": "En 2007, la chanteuse canadienne Feist sortait \"My Moon My Man\". Une chanson qui a presque 20 ans et qui revient aujourd’hui sur TikTok. Cette fois, pour accompagner les déclarations d’amour des internautes.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-315a5079",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "\"L'exception culturelle, quel avenir ?\" : questions sur l'ambition française pour la culture, avant la présidentielle",
+			"url": "https://www.franceinfo.fr/replay-radio/livre-actu/l-exception-culturelle-quel-avenir-questions-sur-l-ambition-francaise-pour-la-culture-avant-la-presidentielle_8250469.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T08:00:01.000Z",
+			"resume": "Cette semaine, un historien montre comment ont évolué les politiques culturelles en France depuis la création d'un ministère consacré à la culture, il y a 67 ans.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-2508713c",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Jensen Huang face au Congrès : le patron de Nvidia en passe de se faire secouer les puces",
+			"url": "https://www.liberation.fr/economie/economie-numerique/jensen-huang-face-au-congres-le-patron-de-nvidia-en-passe-de-se-faire-secouer-les-puces-20261129_GZ2JQBFSGND75AH5ZSRODN7XDY/",
+			"publie_le": "2026-11-29T07:54:00.000Z",
+			"resume": "Protégé de Donald Trump, le milliardaire tout juste réinstallé à la tête de son entreprise devra s’expliquer sur sa liaison avec Alice Huang, une entrepreneuse soupçonnée d’espionnage chinois et de trafic illégal de puces d’IA.",
+			"langue": "fr",
+			"rubrique_suggeree": "ia",
+			"agence_origine": null
+		},
+		{
+			"id": "numerama-d2fd5ce4",
+			"source_id": "numerama",
+			"media": "Numerama",
+			"titre": "Le paradoxe français : BYD, d’ennemie à sauveur de l’automobile nationale",
+			"url": "https://www.numerama.com/vroom/2386573-le-paradoxe-francais-byd-dennemie-a-sauveur-de-lautomobile-nationale.html",
+			"publie_le": "2026-11-29T07:35:00.000Z",
+			"resume": "BYD en Moselle, c'est peut-être 900 emplois sauvés. Mais à quel prix pour notre souveraineté industrielle ? L'usine de Hambach était au coeur de l'édito de la newsletter Watt Else du 26 novembre 2026.",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "aerobuzz-9b88318e",
+			"source_id": "aerobuzz",
+			"media": "Aerobuzz",
+			"titre": "Le syndrome Potemkine",
+			"url": "https://www.aerobuzz.fr/depose-minute/le-syndrome-potemkine/",
+			"publie_le": "2026-11-29T07:30:00.000Z",
+			"resume": "Lundi dernier, le Président de la République française s’est rendu chez Airbus, à Toulouse. Pas de risque de faire de mauvaises rencontres ; l’accès au site est bien gardé. Pas besoin non plus de ripoliner le site ; Airbus rayonne naturellement. C’est le décor idéal pour envoyer un message aux industriels étrangers qui hésitent encore à choisir L’article Le syndrome Potemkine est apparu en premie…",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-53b43a4f",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "«J’ai été une terroriste» : au procès d’Emilie König, la violence et les remords de l’accusée",
+			"url": "https://www.liberation.fr/societe/police-justice/jai-ete-une-terroriste-au-proces-demilie-konig-la-violence-et-les-remords-de-laccusee-20261129_H5CSSEQHWNEZ7P7NTGS347MP3M/",
+			"publie_le": "2026-11-29T07:20:51.000Z",
+			"resume": "La plus médiatique des revenantes de Syrie a été longuement interrogée par la cour d’assises spéciale de Paris, samedi 28 novembre, sur son parcours de radicalisation.",
+			"langue": "fr",
+			"rubrique_suggeree": "ia",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-100c96bf",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Kanal à Bruxelles : dix expos pour des débuts plein pot",
+			"url": "https://www.liberation.fr/culture/kanal-a-bruxelles-dix-expos-pour-des-debuts-plein-pot-20261128_ASUHEE7MAZF73BA62RXEF37664/",
+			"publie_le": "2026-11-29T07:08:43.000Z",
+			"resume": "Le nouveau centre d’art belge, qui ouvre ses portes ce samedi 28 novembre, a mis le paquet pour son inauguration, avec une enthousiasmante programmation à tiroirs qui bouscule les principes mêmes du musée et une traversée des collections du centre Pompidou.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-444e3e75",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "Législatives en Espagne: Sanchez dos au mur, la droite et l'extrême droite aux portes du pouvoir",
+			"url": "https://www.rfi.fr/fr/europe/20261129-l%C3%A9gislatives-en-espagne-sanchez-dos-au-mur-la-droite-et-l-extr%C3%AAme-droite-aux-portes-du-pouvoir",
+			"publie_le": "2026-11-29T07:07:40.000Z",
+			"resume": "Pedro Sanchez vise dimanche une nouvelle remontada électorale pour se maintenir au pouvoir en Espagne, lors des législatives à l'issue desquelles la droite, donnée favorite, pourrait s'allier à l'extrême droite, aux portes de l'exécutif pour la première fois depuis la mort de Franco en 1975.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "humanite-f72f0196",
+			"source_id": "humanite",
+			"media": "L'Humanité",
+			"titre": "Contre le RN, rien n’est joué : nos médias s’unissent face à l’extrême droite | ÇA IRA !",
+			"url": "https://www.humanite.fr/medias/blast/contre-le-rn-rien-nest-joue-nos-medias-sunissent-face-a-lextreme-droite-ca-ira",
+			"publie_le": "2026-11-29T07:01:00.000Z",
+			"resume": "À l'approche de l'élection présidentielle de 2027, cinq médias, l'Humanité, Blast, Les Inrockuptibles, Radio Nova et StreetPress, unissent à nouveau leurs forces pour publier le deuxième numéro du hors-série « Combat » consacré au Rassemblement national.Sur le plateau de ÇA IRA !, Rosa Moussaoui (l'Humanité), Johan Weisz (StreetPress), Pierre Siankowski (Radio Nova/Les Inrocks) et Denis Robert (B…",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "air-journal-d1c93548",
+			"source_id": "air-journal",
+			"media": "Air Journal",
+			"titre": "Maghreb : le Maroc devient le moteur du trafic aérien avec l’Europe, loin devant l’Algérie et la Tunisie",
+			"url": "https://www.air-journal.fr/2026-11-29-maghreb-le-maroc-devient-le-moteur-du-trafic-aerien-avec-leurope-loin-devant-lalgerie-et-la-tunisie-5279386.html",
+			"publie_le": "2026-11-29T07:00:55.000Z",
+			"resume": "Royal Air Maroc (RAM) accélère son avance sur Air Algérie sur le continent africain. Selon les données d’OAG pour novembre 2026, la compagnie nationale marocaine propose 792 378 sièges au départ des aéroports africains, contre 683 188 pour son homologue algérienne, soit un écart de 109 190 sièges. RAM se classe ainsi quatrième parmi les […]",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-72a97194",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "« Pas un outil, mais un successeur » : l’avertissement glaçant de Geoffrey Hinton, le parrain de l’IA",
+			"url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-pas-outil-mais-successeur-avertissement-glacant-geoffrey-hinton-parrain-ia-g6r7-139698/#xtor%3DRSS-8",
+			"publie_le": "2026-11-29T07:00:00.000Z",
+			"resume": "Destruction du travail, de l’économie, de l’esprit et guerres d’une violence excessive… L’un des parrains de l’IA accuse les géants de la tech d’inconscience par appât du gain et dresse un tableau noir d'une humanité dépassée par des IA devenues incontrôlables.",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-11b0f10c",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "Inde: examen sous tension d'un projet de redécoupage électoral du BJP au pouvoir",
+			"url": "https://www.rfi.fr/fr/asie-pacifique/20261129-inde-examen-sous-tension-d-un-projet-de-red%C3%A9coupage-%C3%A9lectoral-du-bjp-au-pouvoir",
+			"publie_le": "2026-11-29T06:46:45.000Z",
+			"resume": "Emballement politique en Inde ce week-end. Le gouvernement de Narendra Modi revient à la charge avec un projet sensible de redécoupage électoral. Un paquet législatif, qui sera présenté ce lundi 30 novembre 2026, prévoit d'augmenter de 50 % le nombre de députés (pour atteindre jusqu'à 850 sièges) et de réserver un tiers des sièges aux femmes. Mais l'opposition soupçonne le pouvoir de remodeler la…",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-0723acac",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
+			"url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+			"publie_le": "2026-11-29T06:39:26.000Z",
+			"resume": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See a…",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-2b55b09c",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "Mike Love, cofondateur des Beach Boys, est mort à 85 ans",
+			"url": "https://www.france24.com/fr/culture/20261129-mike-love-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans",
+			"publie_le": "2026-11-29T06:29:06.000Z",
+			"resume": "Il a popularisé la musique surf : le chanteur et cofondateur des Beach Boys, Mike Love, est mort à l'âge de 85 ans, a annoncé son attachée de presse samedi.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-f4e7c523",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
+			"url": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
+			"publie_le": "2026-11-29T06:15:54.000Z",
+			"resume": "Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary vote Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Victorian One Nation candidates and campaigners have questioned whether the party did everything it could to secure the number of lower house seats t…",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-cd0840fc",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "Équateur: les élections locales se tiennent dans un climat d'extrême violence",
+			"url": "https://www.rfi.fr/fr/am%C3%A9riques/20261129-%C3%A9quateur-les-%C3%A9lections-locales-se-tiennent-dans-un-climat-d-extr%C3%AAme-violence",
+			"publie_le": "2026-11-29T06:11:16.000Z",
+			"resume": "Des élections locales se tiennent ce dimanche 29 novembre en Équateur. Près de 14 millions d'électeurs sont appelés aux urnes pour élire 222 maires et 23 préfets. Que ce soit à Quito, la capitale, dans le port de Guayaquil ou dans les villes de Playas et Naranjal, certains candidats ont un point en commun : ils font l’objet d’une enquête du parquet équatorien. Dans le port de Manta, le candidat J…",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-9c05e7c8",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "États-Unis: Mike Love, cofondateur du groupe The Beach Boys, est mort à l'âge de 85 ans",
+			"url": "https://www.rfi.fr/fr/musique/20261129-%C3%A9tats-unis-mike-love-cofondateur-du-groupe-the-beach-boys-est-mort-%C3%A0-l-%C3%A2ge-de-85-ans",
+			"publie_le": "2026-11-29T06:08:43.000Z",
+			"resume": "Mike Love, chanteur et cofondateur du groupe The Beach Boys, est décédé à l'âge de 85 ans, ont annoncé samedi des médias américains.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-5fbe6e93",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "Le mathématicien qui parle à l'IA: Levent Alpöge, entre génie, audace et controverse",
+			"url": "https://www.rfi.fr/fr/technologies/20261129-le-math%C3%A9maticien-qui-parle-aux-machines-levent-alp%C3%B6ge-entre-g%C3%A9nie-audace-et-controverse",
+			"publie_le": "2026-11-29T06:05:53.000Z",
+			"resume": "Chez Anthropic, son badge dit simplement « membre de l’équipe technique ». Dans les faits, Levent Alpöge orchestre des flottes d’agents IA pour attaquer des problèmes mathématiques que l’humanité n’a pas résolus depuis des siècles. Sa méthode, qu’il appelle « psychose IA », repose sur un dialogue intensif, presque obsessionnel, entre l’homme et la machine. Portrait et explications de la méthode d…",
+			"langue": "fr",
+			"rubrique_suggeree": "ia",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-0829c51c",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "Ce n'est plus 14 : après 60 ans, la tension visée par les nouvelles recommandations européennes est plus basse qu'avant",
+			"url": "https://www.futura-sciences.com/sante/actualites/hypertension-ce-nest-plus-14-apres-60-ans-tension-visee-nouvelles-recommandations-europeennes-plus-basse-quavant-prf21-139432/#xtor%3DRSS-8",
+			"publie_le": "2026-11-29T06:03:23.000Z",
+			"resume": "La tension artérielle doit-elle être plus basse après 60 ans ? Les nouvelles recommandations de la Société européenne de cardiologie (ESC), publiées en 2024, préconisent désormais un objectif systolique de 120 à 129 mmHg chez la plupart des adultes traités. Une évolution qui repose sur plusieurs...",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "air-journal-1af2426c",
+			"source_id": "air-journal",
+			"media": "Air Journal",
+			"titre": "Aéroports de Paris : CGT et FO déposent un préavis de grève du 17 au 20 décembre, avant Noël",
+			"url": "https://www.air-journal.fr/2026-11-29-aeroports-de-paris-cgt-et-fo-deposent-un-preavis-de-greve-du-17-au-20-decembre-avant-noel-5279404.html",
+			"publie_le": "2026-11-29T06:00:31.000Z",
+			"resume": "Les syndicats CGT et FO d’Aéroports de Paris (ADP) ont déposé deux préavis de grève couvrant le personnel du groupe du jeudi 17 décembre 2026 à 5 heures au dimanche 20 décembre à minuit, soit le premier week-end des vacances de Noël. Ils réclament notamment une hausse de 20% de l’indemnité de transport (IDT) et […]",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-5fc2f5e1",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "\"Nvidia sans Jensen Huang, c'est comme les Bulls sans Michael Jordan\" : comment une crise de gouvernance dans le secteur de l'IA a fait trembler les marchés",
+			"url": "https://www.franceinfo.fr/internet/nvidia/recit-nvidia-sans-jensen-huang-c-est-comme-les-bulls-sans-michael-jordan-comment-une-crise-de-gouvernance-dans-le-secteur-de-l-ia-a-fait-trembler-les-marches_8302998.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T06:00:15.000Z",
+			"resume": "Le départ, puis le retour, de Jensen Huang à la tête de la multinationale américaine face à l'inquiétude des marchés prouvent qu'elle est devenue un rouage central de l'écosystème IA. Ces événements consolident aussi les doutes sur la viabilité financière du secteur.",
+			"langue": "fr",
+			"rubrique_suggeree": "ia",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-cb18ca66",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "«Un pur produit des chaînes d’info» : au RN, Julien Odoul, l’embarrassant porte-parole «qui n’a aucune ligne»",
+			"url": "https://www.liberation.fr/politique/un-pur-produit-des-chaines-dinfo-au-rn-julien-odoul-lembarrassant-porte-parole-qui-na-aucune-ligne-20261129_IVDBQE26BBEAJDFAF5BBJ7SUSI/",
+			"publie_le": "2026-11-29T06:00:00.000Z",
+			"resume": "Le député de l’Yonne irrite jusqu’en interne pour ses outrances, ses approximations et son opportunisme. Il pousse aussi à son comble le soutien du parti d’extrême droite à la politique des faucons israéliens.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-9ae33658",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Retour en prison, peine aménageable, relaxe... Pour Nicolas Sarkozy, quatre scénarios avant la décision de la cour d'appel sur les soupçons de financement libyen lundi",
+			"url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T05:59:14.000Z",
+			"resume": "La cour d'appel de Paris rend son arrêt lundi après-midi, après un deuxième procès au printemps dans cette affaire d'Etat. L'ancien président de la République avait écopé de cinq ans de prison ferme en première instance. Une condamnation retentissante qui lui a valu d'être incarcéré pendant trois semaines.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-bd509e69",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "Profil des soldats tués, batailles les plus meurtrières... Ce que révèle la gigantesque fuite de données russes sur le bilan de la guerre en Ukraine",
+			"url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/profil-des-soldats-tues-batailles-les-plus-meurtrieres-ce-que-revele-la-gigantesque-fuite-de-donnees-russes-sur-le-bilan-de-la-guerre-en-ukraine_8297457.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T05:55:11.000Z",
+			"resume": "Le piratage de l'agence nationale des statistiques russe par des hackers pro-ukrainiens permet d'éclairer l'effroyable bilan humain de la guerre initiée par Vladimir Poutine en février 2022.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-une-deee2697",
+			"source_id": "franceinfo-une",
+			"media": "franceinfo",
+			"titre": "\"Echanges tronqués\", \"propos déformés\", \"méthodes staliniennes\"... On décrypte la défense de Jordan Bardella face aux accusations d'antisémitisme",
+			"url": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/echanges-tronques-propos-deformes-methodes-staliniennes-on-decrypte-la-defense-de-jordan-bardella-face-aux-accusations-d-antisemitisme_8304696.html#xtor=RSS-3-[lestitres]",
+			"publie_le": "2026-11-29T05:54:01.000Z",
+			"resume": "Confronté à de nouvelles révélations du Mediapart et du \"Monde\" sur des messages antisémites qui lui sont attribués, le président du Rassemblement national conserve la même ligne de défense et nie en bloc.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-234e5855",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "\"Echanges tronqués\", \"propos déformés\", \"méthodes staliniennes\"... On décrypte la défense de Jordan Bardella face aux accusations d'antisémitisme",
+			"url": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/echanges-tronques-propos-deformes-methodes-staliniennes-on-decrypte-la-defense-de-jordan-bardella-face-aux-accusations-d-antisemitisme_8304696.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-29T05:54:01.000Z",
+			"resume": "Confronté à de nouvelles révélations du Mediapart et du \"Monde\" sur des messages antisémites qui lui sont attribués, le président du Rassemblement national conserve la même ligne de défense et nie en bloc.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-culture-a9f2a085",
+			"source_id": "lemonde-culture",
+			"media": "Le Monde (Culture)",
+			"titre": "Mike Love, cofondateur des Beach Boys, est mort à l’âge de 85 ans",
+			"url": "https://www.lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html",
+			"publie_le": "2026-11-29T05:39:49.000Z",
+			"resume": "Visage emblématique du groupe de pop-rock américain pendant des décennies, ce natif de Los Angeles avait coécrit et interprété, comme chanteur principal, des classiques tels que « Surfin’ U.S.A. » et « California Girls ».",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-8ec46746",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "Au Liban du Sud, Beyrouth tente d'empêcher Israël «d'effacer ses crimes»",
+			"url": "https://www.rfi.fr/fr/moyen-orient/20261129-au-liban-du-sud-beyrouth-tente-d-emp%C3%AAcher-isra%C3%ABl-d-effacer-ses-crimes",
+			"publie_le": "2026-11-29T05:33:46.000Z",
+			"resume": "La ministre libanaise de l'Environnement, Tamara El Zein, a averti que le vol par l'armée israélienne des décombres des villages détruits au Liban-Sud menace d'effacer des preuves matérielles indispensables pour documenter les crimes de guerre et réclamer des réparations. Dans un document intitulé « Documentation scientifique et responsabilité environnementale : préserver la mémoire et les droits…",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-0938bb36",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Attaques des politiques contre la presse : «Libération» n’est pas et ne sera jamais l’organe d’un parti",
+			"url": "https://www.liberation.fr/idees-et-debats/editorial/attaques-des-politiques-contre-la-presse-liberation-nest-pas-et-ne-sera-jamais-lorgane-dun-parti-20261129_KYUBXX7J7REVFAMG76ATEVI22M/",
+			"publie_le": "2026-11-29T05:30:00.000Z",
+			"resume": "A cinq mois de l’élection présidentielle, les attaques multiples, répétées et virulentes contre les médias, venues de l’extrême droite comme de Jean-Luc Mélenchon lors de son déplacement en Allemagne vendredi, permettent de réaffirmer une chose : le droit fondamental à une presse libre, indépendante et intransigeante.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-a0ae5329",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "L'histoire oubliée des Lumières en Iran retracée dans un ouvrage salutaire par Stéphanie Roza et Amirpasha Tavakkoli",
+			"url": "https://www.franceinfo.fr/culture/livres/prix-litteraires/l-histoire-oubliee-des-lumieres-en-iran-retracee-dans-un-ouvrage-salutaire-par-stephanie-roza-et-amirpasha-tavakkoli_8298006.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-29T05:10:02.000Z",
+			"resume": "Un livre qui donne des clés de lecture et des pistes de compréhension pour voir que l'histoire politique de l'Iran ne se résume pas à la République islamique, mais qu'elle est beaucoup plus complexe.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-9a754a0f",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "Vous avez des traces de moisissures chez vous ? Une vaste étude française révèle un risque pour votre santé",
+			"url": "https://www.futura-sciences.com/sante/actualites/asthme-vous-avez-traces-moisissures-chez-vous-vaste-etude-francaise-revele-risque-votre-sante-139601/#xtor%3DRSS-8",
+			"publie_le": "2026-11-29T05:07:38.000Z",
+			"resume": "Présentes dans près d'un logement sur quatre en France, les moisissures restent souvent banalisées, bien que leurs causes soient documentées : dégâts des eaux, isolation défaillante, chauffage inabordable. Les logements les plus vulnérables sont souvent les plus exposés et les effets sur...",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "nasa-0acca285",
+			"source_id": "nasa",
+			"media": "NASA",
+			"titre": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+			"url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+			"publie_le": "2026-11-29T05:05:00.000Z",
+			"resume": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark […]",
+			"langue": "en",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-68d34dfe",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "En Alaska, la vie façon «Truman Show» dans une base militaire américaine",
+			"url": "https://www.liberation.fr/international/amerique/en-alaska-la-vie-facon-truman-show-dans-une-base-militaire-americaine-20261129_CFKKVHAW7RFXLEYGEJBDETLSDE/",
+			"publie_le": "2026-11-29T05:01:00.000Z",
+			"resume": "A Anchorage, les forces armées des Etats-Unis vivent entre elles, dans une gigantesque «ville dans la ville». Un quotidien quasiment dystopique, au risque de se couper de la société civile.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-culture-8ec3016e",
+			"source_id": "lemonde-culture",
+			"media": "Le Monde (Culture)",
+			"titre": "Cinq podcasts sur la sexualité à glisser dans la playlist de votre adolescent",
+			"url": "https://www.lemonde.fr/intimites/article/2026/11/29/cinq-podcasts-sur-la-sexualite-a-glisser-dans-la-playlist-de-votre-adolescent_6816240_6190330.html",
+			"publie_le": "2026-11-29T05:00:51.000Z",
+			"resume": "Si vous avez du mal à parler à votre enfant du corps, du désir et du plaisir mais que vous souhaitez qu’il dispose d’informations fiables et précises, voici une sélection de podcasts adaptés au jeune public.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-une-64f1db3f",
+			"source_id": "lemonde-une",
+			"media": "Le Monde",
+			"titre": "« Pourquoi on ne pourrait pas être de droite et aimer le punk ? » : comment David Lisnard a fait de la culture un outil de promotion politique",
+			"url": "https://www.lemonde.fr/politique/article/2026/11/29/pourquoi-on-ne-pourrait-pas-etre-de-droite-et-aimer-le-punk-comment-david-lisnard-a-fait-de-la-culture-un-outil-de-promotion-politique_6816239_823448.html",
+			"publie_le": "2026-11-29T05:00:37.000Z",
+			"resume": "Fils d’un footballeur et d’une danseuse reconvertis dans le commerce, le candidat à la présidentielle a été biberonné par son grand frère au rock et à la littérature. Maire de Cannes, la ville du festival de cinéma, il a fait du domaine culturel sa rampe de lancement politique.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-culture-3b2e6317",
+			"source_id": "lemonde-culture",
+			"media": "Le Monde (Culture)",
+			"titre": "Noël Jamet, un « grand timide » devenu champion du monde incontesté du cri de cochon : « Ça sort tout seul, machinalement »",
+			"url": "https://www.lemonde.fr/m-perso/article/2026/11/29/noel-jamet-un-grand-timide-devenu-champion-du-monde-inconteste-du-cri-de-cochon-ca-sort-tout-seul-machinalement_6816234_4497916.html",
+			"publie_le": "2026-11-29T05:00:19.000Z",
+			"resume": "A 59 ans, surnommé le « Pavarotti du grouinement », il imite depuis vingt ans, avec un réalisme saisissant, toute la palette vocale du porc, du premier cri du porcelet jusqu’à son dernier souffle. Fort de vingt titres nationaux et mondiaux, il s’apprête à passer le relais.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-une-9ba1df09",
+			"source_id": "lemonde-une",
+			"media": "Le Monde",
+			"titre": "« Je n’aurais pas fait ce livre si je n’avais pas eu une forme de sympathie pour Emmanuel Macron » : Arthur Chevallier, chroniqueur bienveillant du président",
+			"url": "https://www.lemonde.fr/m-le-mag/article/2026/11/29/je-n-aurais-pas-fait-ce-livre-si-je-n-avais-pas-eu-une-forme-de-sympathie-pour-emmanuel-macron-arthur-chevallier-chroniqueur-bienveillant-du-president_6816232_4500055.html",
+			"publie_le": "2026-11-29T05:00:01.000Z",
+			"resume": "L’éditeur est l’un des rares témoins de la fin de règne crépusculaire d’Emmanuel Macron. Après avoir eu un accès privilégié au président, ce féru de Napoléon signe « Ne sifflez pas Diderot », à paraître en janvier 2027, un essai nourri de leurs échanges. L’entourage du chef de l’Etat y voit l’occasion de reprendre la main sur le récit qui restera de son double quinquennat.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-5380e17e",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "En Gagaouzie, une élection à grand enjeu pour la Moldavie, pays candidat à l'UE",
+			"url": "https://www.rfi.fr/fr/europe/20261129-en-gagaouzie-une-%C3%A9lection-%C3%A0-grand-enjeu-pour-la-moldavie-pays-candidat-%C3%A0-l-ue",
+			"publie_le": "2026-11-29T04:11:33.000Z",
+			"resume": "En Moldavie, les 50 000 électeurs de Gagaouzie sont attendus aux urnes pour élire leur prochain gouverneur. La région autonome, nichée au sud de la République de Moldavie, vote ce dimanche 29 novembre, lors du second tour des élections. Cette région moldave est historiquement proche de la Russie, les habitants y parlent en grande majorité russe, dans un pays principalement roumanophone. L’ancien…",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-7c231f34",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+			"url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+			"publie_le": "2026-11-29T04:00:04.000Z",
+			"resume": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands. The 81-ye…",
+			"langue": "en",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-f441b26e",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "Guinée-Bissau: la Cédéao exprime sa «profonde préoccupation» après le report des élections de deux ans",
+			"url": "https://www.rfi.fr/fr/afrique/20261129-guin%C3%A9e-bissau-la-c%C3%A9d%C3%A9ao-exprime-sa-profonde-pr%C3%A9occupation-apr%C3%A8s-le-report-des-%C3%A9lections-de-deux-ans",
+			"publie_le": "2026-11-29T03:10:46.000Z",
+			"resume": "La Communauté économique des États de l'Afrique de l'Ouest (Cédéao) exprime sa « profonde préoccupation » à la suite de l’extension de la période de transition en Guinée-Bissau jusqu’au 26 novembre 2028. La junte au pouvoir depuis un an à Bissau a annoncé jeudi 26 novembre un report dans deux ans des élections présidentielle et législatives. Des élections prévues en décembre et qui devaient acter…",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "bbc-monde-ba3dbc58",
+			"source_id": "bbc-monde",
+			"media": "BBC News (Monde)",
+			"titre": "Google halts 'illegal construction' of Belgian AI data centre",
+			"url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+			"publie_le": "2026-11-29T02:28:05.000Z",
+			"resume": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+			"langue": "en",
+			"rubrique_suggeree": "ia",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-b6ec5dd9",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+			"url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+			"publie_le": "2026-11-29T01:41:18.000Z",
+			"resume": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county magistrate races, up from five in its dis…",
+			"langue": "en",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "bbc-monde-7186a651",
+			"source_id": "bbc-monde",
+			"media": "BBC News (Monde)",
+			"titre": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+			"url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+			"publie_le": "2026-11-28T23:14:55.000Z",
+			"resume": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+			"langue": "en",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "air-journal-5fbaa40d",
+			"source_id": "air-journal",
+			"media": "Air Journal",
+			"titre": "Le 29 novembre 1923 dans le ciel : Raoul Pateras Pescara de Castelluccio signe un record",
+			"url": "https://www.air-journal.fr/2026-11-29-le-29-novembre-1923-dans-le-ciel-raoul-pateras-pescara-de-castelluccio-signe-un-record-5279403.html",
+			"publie_le": "2026-11-28T23:03:58.000Z",
+			"resume": "Histoire de l’aviation – 29 novembre 1923. En ce jeudi 29 novembre 1923, l’ingénieur d’origine argentine Raoul Pateras Pescara de Castelluccio investit le champ de manœuvre de la commune d’Issy-les-Moulineaux. Lors de cette journée, l’inventeur va prendre lui-même les commandes de son hélicoptère afin de procéder à une nouvelle série d’expérimentations de vol. En présence […]",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-7cd1bd67",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "La Russie subit des pertes vertigineuses dans la guerre en Ukraine",
+			"url": "https://www.rfi.fr/fr/podcasts/lignes-de-d%C3%A9fense/20261128-la-russie-subit-des-pertes-vertigineuses-dans-la-guerre-en-ukraine",
+			"publie_le": "2026-11-28T23:01:46.000Z",
+			"resume": "Le Kremlin a refusé de commenter mercredi 25 novembre des estimations basées sur des données piratées de statistiques officielles selon lesquelles les pertes russes en Ukraine pourraient dépasser les 700 000 morts en près de cinq ans de guerre. Le nombre de soldats russes tués depuis 2022 pourrait même être encore plus élevé.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-81e549c4",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "Présidentielle 2027 : \"Jordan Bardella reste un atout précieux pour Marine Le Pen\"",
+			"url": "https://www.france24.com/fr/vid%C3%A9o/20261128-pr%C3%A9sidentielle-2027-jordan-bardella-reste-un-atout-pr%C3%A9cieux-pour-marine-le-pen",
+			"publie_le": "2026-11-28T22:51:30.000Z",
+			"resume": "Au menu de Présidentielle 2027 : Marine Le Pen lance son mouvement des jeunes, la politique internationale s'invite dans la campagne et François Hollande attend encore pour se lancer. Avec Jérémy Marot, adjoint au chef du service politique de l’AFP, co-auteur de Le crépuscule des princes et Stephane Zumsteeg, directeur du département politique et opinion à l'institut de sondage Ipsos BVA.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-8f9c059c",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "Marie-Antoinette : comment la reine la plus controversée de France est devenue une icône pop",
+			"url": "https://www.franceinfo.fr/culture/patrimoine/histoire/marie-antoinette-comment-la-reine-la-plus-controversee-de-france-est-devenue-une-icone-pop_8305143.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-28T22:39:08.000Z",
+			"resume": "Plus de deux siècles après sa mort, Marie-Antoinette fascine toujours. À Versailles, son image se décline partout dans les boutiques, tandis que le cinéma, la musique et la mode continuent de s’emparer de cette reine controversée, devenue une véritable icône pop.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-78d4b96c",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "Municipales en Afrique du Sud : le Democratic Alliance grand perdant des alliances",
+			"url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261128-municipales-en-afrique-du-sud-le-democratic-alliance-grand-perdant-des-alliances",
+			"publie_le": "2026-11-28T22:16:23.000Z",
+			"resume": "En Afrique du Sud où l’ANC a gardé la main sur les grandes villes grâces à des coalitions malgré son revers historique aux municipales. 3 semaines après les élections, on connaît désormais le nom de tous les maires. Dans un paysage politique fracturé, la plupart des villes sud-africaines sont désormais dirigées par des coalitions.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-e41b53c0",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "\"Si dénoncer des discriminations, c'est politique, oui nous sommes politiques\", répond la présidente du Planning familial à Marine Le Pen",
+			"url": "https://www.franceinfo.fr/societe/droits-des-femmes/si-denoncer-des-discriminations-c-est-politique-oui-nous-sommes-politiques-repond-la-presidente-du-planning-familial-a-marine-le-pen_8305155.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-28T22:12:37.000Z",
+			"resume": "\"On sait très bien qu'il y a des mesures conservatrices ou d'extrême droite qui attaquent le droit des femmes, attaquent le droit à l'avortement\", justifie Sarah Durocher, samedi sur franceinfo.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-325ae33b",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "Crise du diamant : pourquoi le Botswana et l’Angola convoitent-ils De Beers ?",
+			"url": "https://www.france24.com/fr/vid%C3%A9o/20261128-crise-du-diamant-pourquoi-le-botswana-et-l-angola-convoitent-ils-de-beers",
+			"publie_le": "2026-11-28T22:12:05.000Z",
+			"resume": "Concurrencée par les diamants de synthèse et fragilisée par le ralentissement de la demande mondiale, l'industrie du diamant naturel traverse une profonde crise. Pourtant, le Botswana et l'Angola ambitionnent de renforcer leur poids dans cette industrie à travers la vente du géant De Beers. Au-delà de l'exploitation minière, c'est toute la question de la souveraineté économique africaine et de la…",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-culture-79f006d2",
+			"source_id": "lemonde-culture",
+			"media": "Le Monde (Culture)",
+			"titre": "La mort de Jean-Claude Vannier, un des plus imaginatifs arrangeurs et compositeurs des années 1960 et 1970",
+			"url": "https://www.lemonde.fr/disparitions/article/2026/11/28/la-mort-de-jean-claude-vannier-un-des-plus-imaginatifs-arrangeurs-et-compositeurs-des-annees-1960-et-1970_6816148_3382.html",
+			"publie_le": "2026-11-28T22:02:11.000Z",
+			"resume": "Il avait notamment travaillé aux côtés de Serge Gainsbourg pour l’album-concept « Histoire de Melody Nelson », mais aussi avec Michel Polnareff, Johnny Hallyday ou Brigitte Fontaine. Il s’est éteint le 26 novembre à l’âge de 83 ans.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "guardian-monde-c4fa02f5",
+			"source_id": "guardian-monde",
+			"media": "The Guardian (Monde)",
+			"titre": "Myanmar military airstrikes on wedding and market kill at least 30",
+			"url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+			"publie_le": "2026-11-28T21:40:35.000Z",
+			"resume": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Saturday, witnesses said, as the death toll from bombings mounted in the week after an international court found the state had committed genocide. A strike on a wedding venue in Moe Bye district in the north-east killed ab…",
+			"langue": "en",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "rfi-2a9691ae",
+			"source_id": "rfi",
+			"media": "RFI",
+			"titre": "Israël: Eisenkot invite Netanyahu à entamer de nouvelles négociations, une rencontre attendue dimanche",
+			"url": "https://www.rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche",
+			"publie_le": "2026-11-28T20:51:36.000Z",
+			"resume": "Le centriste chargé de former le prochain gouvernement israélien, Gadi Eisenkot, a invité samedi 28 novembre le Premier ministre sortant à entamer des négociations immédiates, après que Benyamin Netanyahu lui a proposé d'être le premier à exercer son poste en cas d'accord sur un cabinet dirigé par alternance. Le Likoud a annoncé que Benyamin Netanyahu rencontrerait dimanche matin son principal ri…",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-604ad05c",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "Emmanuelle Piet : \"la prescription n'a aucun sens pour les crimes sexuels\"",
+			"url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261128-emmanuelle-piet-la-prescription-n-a-aucun-sens-pour-les-crimes-sexuels",
+			"publie_le": "2026-11-28T20:34:33.000Z",
+			"resume": "Dans le sillage de la journée internationale de lutte contre les violences faites aux femmes, mobilisations ce samedi dans plusieurs villes de France, pour continuer d'alerter et réclamer plus de moyens pour ce combat, alors que la loi intégrale, adoptée par l'Assemblée, va être examinée au Sénat en janvier. La gynécologue Emmanuelle Piet, médecin de Protection maternelle et infantile en Seine-Sa…",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-d2d1687c",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Le Canon français : \"Quand on veut diviser, on fait ce genre de choses\", estime Catherine Tricot, directrice de la revue Regards",
+			"url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/le-canon-francais-quand-on-veut-diviser-on-fait-ce-genre-de-choses-estime-catherine-tricot-directrice-de-la-revue-regards_8305008.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-28T20:31:41.000Z",
+			"resume": "Catherine Tricot, directrice de la revue Regards, et Jean-Sébastien Ferjou, directeur-fondateur du site Atlantico, étaient les invités du Duel ce samedi 28 novembre sur franceinfo. Ils sont notamment revenus sur les tensions et les violences en marge de la tenue d’un banquet du Canon français.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "france24-336de487",
+			"source_id": "france24",
+			"media": "France 24",
+			"titre": "La France et sept autres pays appellent à des élections en Palestine début 2027",
+			"url": "https://www.france24.com/fr/moyen-orient/20261128-france-huit-pays-appellent-%C3%A9lections-l%C3%A9gislatives-pr%C3%A9sidentielle-palestine-d%C3%A9but-2027-mahmoud-abbas",
+			"publie_le": "2026-11-28T20:19:45.000Z",
+			"resume": "Huit pays, dont la France, ont demandé samedi à l'Autorité palestinienne d'organiser des élections législatives et présidentielle \"au premier trimestre 2027\". Ces élections devaient se tenir ce samedi, mais elles ont été reportées d'un an par le président palestinien, Mahmoud Abbas.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-6e9f6446",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "En 1717, un savant laisse un flacon près d’une fenêtre : ce qui se produit va ouvrir un chapitre décisif de l’histoire de la photographie",
+			"url": "https://www.futura-sciences.com/sciences/actualites/200-ans-photographie-1717-savant-laisse-flacon-pres-fenetre-ce-produit-va-ouvrir-chapitre-decisif-histoire-photographie-138272/#xtor%3DRSS-8",
+			"publie_le": "2026-11-28T20:03:45.000Z",
+			"resume": "Au début du XVIIIe siècle, la camera obscura permet déjà de projeter une image, mais personne ne sait encore l’inscrire durablement sur un support. Jusqu’au jour où une étrange réaction chimique va révéler que la lumière peut laisser une empreinte… à condition de trouver comment l’empêcher de...",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-b5660930",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "En Albanie, des milliers de personnes manifestent contre le pouvoir, de nouveaux heurts avec la police",
+			"url": "https://www.franceinfo.fr/politique/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police_8305065.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-28T19:53:11.000Z",
+			"resume": "Des milliers de personnes se sont réunies, samedi, dans le centre de la capitale albanaise, répondant aux appels séparés d'étudiants et des partis d'opposition à une manifestation nationale.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-1a68b659",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Présidentielle 2027 : François Hollande prêt à se déclarer candidat ?",
+			"url": "https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-28T19:43:19.000Z",
+			"resume": "À 72 ans, François Hollande multiplie les déplacements en France et entretient le suspense sur une possible candidature à la présidentielle de 2027. L'ancien chef de l'État hésite encore entre se lancer et soutenir le vainqueur de la primaire socialiste, Raphaël Glucksmann.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-88802741",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "Il est hospitalisé pour une crise d’absence : les médecins découvrent son estomac rempli de câbles électriques !",
+			"url": "https://www.futura-sciences.com/sante/actualites/estomac-il-hospitalise-crise-absence-medecins-decouvrent-son-estomac-rempli-cables-electriques-139695/#xtor%3DRSS-8",
+			"publie_le": "2026-11-28T19:08:07.000Z",
+			"resume": "Un homme de 22 ans a été hospitalisé après avoir fait une crise d’absence, qui est une forme de crise d’épilepsie entraînant une perte de conscience temporaire et inattendue. Mais une radiographie réalisée par hasard a révélé un amas de corps étrangers dans son estomac. La masse que les médecins...",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-45db91b5",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "Enriqué : \"J'ai été zappé pour une petite polémique stupide\"",
+			"url": "https://www.franceinfo.fr/culture/musique/enrique-j-ai-ete-zappe-pour-une-petite-polemique-stupide_8300073.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-28T19:00:01.000Z",
+			"resume": "🎶 📺 Il y a 48 ans, le dessin animé japonais Goldorak débarquait à la télévision française. Le chanteur Enriqué, premier interprète des génériques en France, revient sur la polémique qui l’a empêché de sortir son disque Goldorak en 1978…",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-619a2ccb",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Huit pays, dont la France, appellent à des élections en Palestine \"au premier trimestre 2027\"",
+			"url": "https://www.franceinfo.fr/monde/palestine/huit-pays-dont-la-france-appellent-a-des-elections-en-palestine-au-premier-trimestre-2027_8305002.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-28T18:35:11.000Z",
+			"resume": "Le président palestinien Mahmoud Abbas a décidé en octobre de reporter les élections législatives en raison des \"obstacles\" dressés, selon lui, par Israël ainsi que de la \"nécessité de créer des conditions politiques, sécuritaires et concrètes appropriées\".",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-241efc14",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "5 euros par jour de prison : le Sénat vote pour taxer les détenus",
+			"url": "https://www.liberation.fr/politique/5-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128_DVB27JZ6YRDAFOZ73FCH5SAM6U/",
+			"publie_le": "2026-11-28T17:53:40.000Z",
+			"resume": "Proposé par plusieurs sénateurs LR et adopté ce samedi à main levée, le dispositif prévoit une «contribution forfaitaire aux frais d’incarcération» qui concernerait ceux qui travaillent en détention ou qui disposent de ressources suffisantes. Le gouvernement ne s’y est pas opposé.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-d1a9515f",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "En Allemagne, un parti de gauche radicale approuve une collaboration ponctuelle avec l'extrême droite",
+			"url": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-un-parti-de-gauche-radicale-approuve-une-collaboration-ponctuelle-avec-l-extreme-droite_8304822.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-28T17:50:12.000Z",
+			"resume": "Le parti d'extrême droite AfD est arrivé largement en tête des élections régionales début septembre en Saxe-Anhalt, mais il lui a manqué trois sièges pour obtenir la majorité absolue au parlement, où le parti de gauche radicale BSW dispose de cinq élus.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-1a8f8ed9",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "Pomme chante à son tour ses 30 ans",
+			"url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/pomme-chante-a-son-tour-ses-30-ans_8281868.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-28T17:00:03.000Z",
+			"resume": "La tradition est fournie depuis quelques générations : voici maintenant Pomme qui atteint l'âge auquel on ne peut plus nier être un adulte. Retour sur quelques souvenirs de trentièmes anniversaires.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-7165bd9e",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "\"Blade Runner 2099\" : un \"Blade Runner\" au féminin",
+			"url": "https://www.franceinfo.fr/replay-radio/l-empire-des-series/blade-runner-2099-un-blade-runner-au-feminin_8281865.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-28T17:00:02.000Z",
+			"resume": "Dans cette première série dérivée de l'univers de \"Blade Runner\", les androïdes ont désormais pris le pouvoir. Une \"Replicant\" et une \"humaine\" s'associent.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-ed698e58",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "16 ans après la marée noire, ce qui se passe dans les grands fonds du golfe du Mexique inquiète les scientifiques",
+			"url": "https://www.futura-sciences.com/planete/actualites/maree-noire-16-ans-apres-maree-noire-ce-passe-grands-fonds-golfe-mexique-inquiete-scientifiques-k8p9-139665/#xtor%3DRSS-8",
+			"publie_le": "2026-11-28T17:00:00.000Z",
+			"resume": "Le 20 avril 2010, une explosion ravageait la plateforme Deepwater Horizon dans le golfe du Mexique, tuant onze travailleurs. Entre 4 et 4,9 millions de barils de pétrole se sont déversés dans l'océan. Seize ans plus tard, les chercheurs tirent un bilan alarmant : un effondrement écologique...",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "bbc-monde-2156ceea",
+			"source_id": "bbc-monde",
+			"media": "BBC News (Monde)",
+			"titre": "Dozens killed in Myanmar military strikes on wedding venue and school",
+			"url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+			"publie_le": "2026-11-28T16:53:20.000Z",
+			"resume": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+			"langue": "en",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "numerama-b856f809",
+			"source_id": "numerama",
+			"media": "Numerama",
+			"titre": "Essai McLaren Artura : l’électrique en fait une meilleure supercar, mais la marque ne veut pas aller plus loin",
+			"url": "https://www.numerama.com/vroom/2384895-essai-mclaren-artura-lelectrique-en-fait-une-meilleure-supercar-mais-la-marque-ne-veut-pas-aller-plus-loin.html",
+			"publie_le": "2026-11-28T16:47:11.000Z",
+			"resume": "Sur la piste de Dunsfold, ancien terrain de jeu de Top Gear, nous avons testé l'Artura, la supercar hybride rechargeable de McLaren. Son moteur électrique gomme le temps de réponse des turbos et rend la voiture plus vive et plus lisible. Pourtant, selon son ingénieur en chef, les clients de ce niveau veulent le drame d'un moteur thermique, pas celui d'une électrique.",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-6a6978b2",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "École catholique de Vendée : Bruno Retailleau recrute-t-il ses collaborateurs à l’ICES de Philippe de Villiers ?",
+			"url": "https://www.franceinfo.fr/vrai-ou-fake/ecole-catholique-de-vendee-bruno-retailleau-recrute-t-il-ses-collaborateurs-a-l-ices-de-philippe-de-villiers_8304780.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-28T16:44:21.000Z",
+			"resume": "Plusieurs proches et collaborateurs de Bruno Retailleau, candidat LR à l’élection présidentielle de 2027, viennent de la même école, l’institut catholique de Vendée. Les équipes de France Télévisions ont voulu savoir ce qui y est enseigné.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-politique-e3a1f2c9",
+			"source_id": "franceinfo-politique",
+			"media": "franceinfo (Politique)",
+			"titre": "Mohammed VI, partenaire embarrassant de Teddy Riner",
+			"url": "https://www.franceinfo.fr/replay-magazine/franceinfo/vrai-ou-fake-l-emission/mohammed-vi-partenaire-embarrassant-de-teddy-riner_8304792.html#xtor=RSS-3-%5Bpolitique%5D",
+			"publie_le": "2026-11-28T16:30:47.000Z",
+			"resume": "La candidature à la présidentielle de Teddy Riner en France soulève la question de possibles conflits d'intérêts avec le roi du Maroc. Selon des enquêtes de \"Mediapart\", l'ancien judoka et Mohammed VI entretiendraient des liens financiers étroits dans plusieurs affaires.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-culture-2ee336d0",
+			"source_id": "lemonde-culture",
+			"media": "Le Monde (Culture)",
+			"titre": "« Being Heumann », sur Apple TV : l’incroyable combativité d’une activiste en fauteuil roulant",
+			"url": "https://www.lemonde.fr/culture/article/2026/11/28/being-heumann-sur-apple-tv-l-incroyable-combativite-d-une-activiste-en-fauteuil-roulant_6816129_3246.html",
+			"publie_le": "2026-11-28T16:30:07.000Z",
+			"resume": "La réalisatrice Sian Heder met en lumière la lutte de l’Américaine Judy Heumann, méconnue en France, qui a œuvré vaillamment pour faire avancer les droits des personnes en situation de handicap.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "lacroix-57275f3a",
+			"source_id": "lacroix",
+			"media": "La Croix",
+			"titre": "Ukraine : une étude témoigne de l’intensification du conflit avec Moscou",
+			"url": "https://www.la-croix.com/international/ukraine-une-etude-temoigne-de-l-intensification-du-conflit-avec-moscou-20261128",
+			"publie_le": "2026-11-28T16:30:01.000Z",
+			"resume": "Les attaques russes contre les ponts ukrainiens ont atteint en octobre et novembre 2026 un niveau inédit depuis 2022, selon une analyse de l’AFP fondée sur les données de l’ONG Acled. De son côté, Kiev multiplie les frappes contre les infrastructures stratégiques russes, en assumant d’étendre le conflit bien au-delà de la ligne de front.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "humanite-6f0f126c",
+			"source_id": "humanite",
+			"media": "L'Humanité",
+			"titre": "« La présidentielle risque de tout faire basculer » : à Paris, la détermination des féministes à combattre l’extrême droite",
+			"url": "https://www.humanite.fr/societe/feminicides/la-presidentielle-risque-de-tout-faire-basculer-a-paris-la-determination-des-feministes-a-combattre-lextreme-droite",
+			"publie_le": "2026-11-28T16:30:00.000Z",
+			"resume": "Deux cortèges ont défilé dans la capitale, samedi 28 novembre, contre les violences faites aux femmes. Tandis que #NousToutes marchait de République à Nation, Grève féministe, la Fondation des femmes et les syndicats ralliaient la place d’Italie, depuis le Panthéon, avec une exigence : que le Sénat vote la loi intégrale et que l’État finance son application.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-abe0bf72",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "Pendant 7 ans, un télescope observe une planète géante : en 2026, elle disparaît de ses mesures, et une autre planète serait responsable",
+			"url": "https://www.futura-sciences.com/sciences/actualites/exoplanete-pendant-7-ans-telescope-observe-planete-geante-2026-elle-disparait-mesures-autre-planete-serait-responsable-139526/#xtor%3DRSS-8",
+			"publie_le": "2026-11-28T16:07:50.000Z",
+			"resume": "Une exoplanète géante a cessé de passer devant son étoile, alors même que les astronomes l’observaient depuis 7 ans. Impossible, pourtant, qu’elle ait quitté son système. Les astronomes soupçonnent une voisine d’avoir joué les trouble-fête.",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "lacroix-55e531dc",
+			"source_id": "lacroix",
+			"media": "La Croix",
+			"titre": "Des chercheurs français inventent la machine à voir les organes en 4D",
+			"url": "https://www.la-croix.com/sante/des-chercheurs-francais-inventent-la-machine-a-voir-les-organes-en-4d-20261128",
+			"publie_le": "2026-11-28T15:39:45.000Z",
+			"resume": "Une équipe Inserm – Institut physique de médecine a mis au point un échographe nouvelle génération qui permet de visualiser le réseau vasculaire mais aussi les flux sanguins d’un rein entier. Une prouesse technologique qui ouvre de larges perspectives pour la médecine.",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "lemonde-culture-c249a018",
+			"source_id": "lemonde-culture",
+			"media": "Le Monde (Culture)",
+			"titre": "Avec « J’attends peu, j’aspire à beaucoup » au Théâtre 13 à Paris, la dystopie est une course d’endurance",
+			"url": "https://www.lemonde.fr/culture/article/2026/11/28/avec-j-attends-peu-j-aspire-a-beaucoup-au-theatre-13-a-paris-la-dystopie-est-une-course-d-endurance_6816121_3246.html",
+			"publie_le": "2026-11-28T15:30:02.000Z",
+			"resume": "Le spectacle conçu par Hugues Duchêne invente, avec allant, les étapes d’un futur calamiteux qui se perd peu à peu dans un trop-plein d’imagination.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "aerobuzz-a539d306",
+			"source_id": "aerobuzz",
+			"media": "Aerobuzz",
+			"titre": "Le dernier nuage – Poétique du ciel #169",
+			"url": "https://www.aerobuzz.fr/podcast-cat/le-dernier-nuage-poetique-du-ciel-169/",
+			"publie_le": "2026-11-28T15:28:00.000Z",
+			"resume": "Luke Howard (1772-1864) a entrepris en 1802 de classifier les différents types de nuages et de les désigner par les noms latins que l’on connaît, évocateurs de leurs formes. La vie de ce pharmacien britannique, père de la météorologie moderne, est racontée dans Le dernier nuage, le premier roman de Frédéric Chignac, dans lequel les L’article Le dernier nuage – Poétique du ciel #169 est apparu en…",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-d05fff68",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "D’immenses cercles de pierres révélés par des photographies aériennes en Arabie saoudite : personne ne sait qui les a construits et leur disposition intrigue les chercheurs",
+			"url": "https://www.futura-sciences.com/sciences/actualites/archeologie-immenses-cercles-pierres-reveles-photographies-aeriennes-arabie-saoudite-personne-ne-sait-construits-leur-disposition-intrigue-chercheurs-139405/#xtor%3DRSS-8",
+			"publie_le": "2026-11-28T15:17:38.000Z",
+			"resume": "Dans l'ouest de l'Arabie saoudite, d'étranges formations de pierres dessinent des figures géométriques visibles depuis le ciel. Leur disposition particulièrement complexe soulève de nombreuses questions sur les intentions de leurs mystérieux bâtisseurs.",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		},
+		{
+			"id": "numerama-b065de8c",
+			"source_id": "numerama",
+			"media": "Numerama",
+			"titre": "GTA 6 sur PC, Superintelligence et hypothèse de Riemann – le récap tech de la semaine",
+			"url": "https://www.numerama.com/tech/2386809-gta-6-sur-pc-superintelligence-et-hypothese-de-riemann-le-recap-tech-de-la-semaine.html",
+			"publie_le": "2026-11-28T15:13:00.000Z",
+			"resume": "Dans une semaine très axée Black Friday, le monde de la tech a fait parler de lui avec les récentes grandes découvertes de l'intelligence artificielle. En parallèle, la lutte pour faire tourner sur GTA 6 sur PC s'est accélérée : le jeu fonctionne désormais dans une version piratée et illégale.",
+			"langue": "fr",
+			"rubrique_suggeree": "ia",
+			"agence_origine": null
+		},
+		{
+			"id": "lacroix-52709ed8",
+			"source_id": "lacroix",
+			"media": "La Croix",
+			"titre": "Élections locales à Taïwan : le candidat pro chinois conserve la mairie de Taipei",
+			"url": "https://www.la-croix.com/international/elections-locales-a-taiwan-le-candidat-pro-chinois-conserve-la-mairie-de-taipei-20261128",
+			"publie_le": "2026-11-28T15:09:50.000Z",
+			"resume": "Les Taïwanais étaient appelés à renouveler leurs élus locaux samedi 28 novembre. Le parti du Kuomintang, favorable à des relations plus étroites avec Pékin, a remporté une victoire symbolique en conservant la mairie de la capitale.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "air-journal-c23c1d97",
+			"source_id": "air-journal",
+			"media": "Air Journal",
+			"titre": "Ryanair mise sur Noël en Belgique : 136 000 places supplémentaires malgré la récente réduction de son programme hivernal",
+			"url": "https://www.air-journal.fr/2026-11-28-ryanair-mise-sur-noel-en-belgique-136-000-places-supplementaires-malgre-la-recente-reduction-de-son-programme-hivernal-5279384.html",
+			"publie_le": "2026-11-28T15:00:18.000Z",
+			"resume": "Ryanair annonce le renforcement temporaire de son offre belge à l’approche des fêtes de fin d’année. La low cost irlandaise prévoit 136 000 places supplémentaires sur ses vols au départ et à destination de la Belgique pour la période de Noël 2026, afin de répondre à la demande de déplacements familiaux et de réunions entre […]",
+			"langue": "fr",
+			"rubrique_suggeree": "aero-spatial",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-40617cf9",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Deux employés de Médecins sans frontières tués par l’armée israélienne à Gaza",
+			"url": "https://www.liberation.fr/international/moyen-orient/deux-employes-de-medecins-sans-frontieres-tues-par-larmee-israelienne-a-gaza-20261128_N7BPZZ3ARREATDRI3EFK6JR6LA/",
+			"publie_le": "2026-11-28T14:55:57.000Z",
+			"resume": "L’organisme humanitaire s’est dit ce samedi 28 novembre «bouleversé par le meurtre» de deux gardiens d’une clinique dans la ville de Gaza. Tsahal a confirmé la frappe mais a affirmé qu’il s’agissait de «terroristes» du Hamas.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "opex360-c4294756",
+			"source_id": "opex360",
+			"media": "Zone Militaire (Opex360)",
+			"titre": "La Roumanie accélère l’achat de véhicules de combat d’infanterie KF-41 Lynx auprès de Rheinmetall",
+			"url": "https://www.opex360.com/2026/11/28/la-roumanie-accelere-lachat-de-vehicules-de-combat-dinfanterie-kf-41-lynx-aupres-de-rheinmetall/",
+			"publie_le": "2026-11-28T14:49:48.000Z",
+			"resume": "En mai dernier, Bucarest notifia au groupe allemand Rheinmetall, via Rheinmetall Automecanica SRL, sa filiale roumaine, un accord-cadre d’une valeur de 3,34 milliards d’euros pour se procurer un total de 298 véhicules de combat d’infanterie [VCI] KF-41 Lynx afin de remplacer les anciens MLI-84, dérivés du BMP-1 de conception soviétique, encore en service au sein... Cet article La Roumanie accélèr…",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-b7ed6c0b",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "«Made in Europe» : la Turquie, victime collatérale de la guerre commerciale entre Bruxelles et Pékin ?",
+			"url": "https://www.liberation.fr/economie/transports/made-in-europe-la-turquie-victime-collaterale-de-la-guerre-commerciale-entre-bruxelles-et-pekin-20261128_JKUFBAHCKZBHVD2IOVOU53DBI4/",
+			"publie_le": "2026-11-28T14:42:00.000Z",
+			"resume": "Au nom du sauvetage de la filière automobile européenne, l’UE souhaite revenir sur l’accord de libre-échange avec la Turquie. De quoi contrarier les constructeurs automobiles européens implantés de l’autre côté du Bosphore et inquiéter Ankara.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "humanite-171241fa",
+			"source_id": "humanite",
+			"media": "L'Humanité",
+			"titre": "Le Kuomintang conserve la mairie de Taipei, malgré la virulente campagne du candidat anti-Chine",
+			"url": "https://www.humanite.fr/monde/chine/le-kuomintang-conserve-la-mairie-de-taipei-malgre-la-virulente-campagne-du-candidat-anti-chine",
+			"publie_le": "2026-11-28T14:30:00.000Z",
+			"resume": "Mis en avant par son parti et plusieurs médias anti-chinois, le candidat Puma Shen, aux accents volontiers trumpistes, a reconnu sa défaite dans la capitale de l’île de Taïwan. Le scrutin s’est joué sur des enjeux locaux, alors que la majorité des habitants sont partisans du statu quo et de la paix.",
+			"langue": "fr",
+			"rubrique_suggeree": "politique",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-58c836c1",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "\"Je me maquillais beaucoup, je portais des vêtements fluo\" : les confidences de Sandrine Bonnaire",
+			"url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/je-me-maquillais-beaucoup-je-portais-des-vetements-fluo-les-confidences-de-sandrine-bonnaire_8304723.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-28T14:29:54.000Z",
+			"resume": "À 16 ans, elle était révélée dans \"À nos amours\" de Maurice Pialat. Sandrine Bonnaire est à l’affiche, mercredi 2 décembre, du film \"Le Lièvre\", un thriller où elle incarne une mère de famille au passé difficile. L’actrice s’est prêtée au jeu du tac au tac.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-de69dc0a",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Birmanie : une frappe aérienne sur un lieu de réception de mariage fait au moins 20 morts",
+			"url": "https://www.liberation.fr/international/asie-pacifique/birmanie-une-frappe-aerienne-sur-un-lieu-de-reception-de-mariage-fait-au-moins-20-morts-20261128_JO2BG3HWP5CJ5GBMNZSFGAIGRE/",
+			"publie_le": "2026-11-28T14:29:31.000Z",
+			"resume": "L’armée contrôle la ville de Moe Bye, où s’est déroulé le drame, alors que les forces d’opposition opèrent dans les villages et les zones rurales alentour.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-26395d09",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Ces musées où l’on devrait entrer avec un visage et ressortir avec un autre, par Emanuele Coccia",
+			"url": "https://www.liberation.fr/idees-et-debats/opinions/ces-musees-ou-lon-devrait-entrer-avec-un-visage-et-ressortir-avec-un-autre-par-emanuele-coccia-20261128_ZTKRU2OB6BFKZBJ36FEZ3FE74Q/",
+			"publie_le": "2026-11-28T14:16:00.000Z",
+			"resume": "Le philosophe, chroniqueur à «Libération», dénonce un moralisme artistique contemporain qui juge le monde et conforte les identités plutôt que de travailler à les métamorphoser.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "liberation-78e7c484",
+			"source_id": "liberation",
+			"media": "Libération",
+			"titre": "Les cargos «Sparta II» et «Angara», dernières victimes en date de la bataille navale ukrainienne contre la Russie",
+			"url": "https://www.liberation.fr/international/europe/les-cargos-sparta-ii-et-angara-dernieres-victimes-en-date-de-la-bataille-navale-ukrainienne-contre-la-russie-20261128_AESWH4J6DRAVBDEFAADS47ZN7A/",
+			"publie_le": "2026-11-28T14:12:08.000Z",
+			"resume": "Touchés en mer Baltique et en Libye par des drones aériens et navals ukrainiens, les deux bateaux civils russes faisaient du transport d’armes depuis plusieurs années pour l’armée.",
+			"langue": "fr",
+			"rubrique_suggeree": "defense",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-41a919e3",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "Salon du livre de Montreuil : \"Avec le théâtre jeunesse, les enfants sont davantage impliqués dans la lecture\"",
+			"url": "https://www.franceinfo.fr/culture/livres/salon-du-livre-et-de-la-presse-jeunesse-de-montreuil/salon-du-livre-de-montreuil-avec-le-theatre-jeunesse-les-enfants-sont-davantage-impliques-dans-la-lecture_8304390.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-28T14:11:48.000Z",
+			"resume": "La sélection 2026 des Pépites du salon compte \"Kingsland\" de Sophie Merceron, une pièce de théâtre pour adolescents. Rencontre avec son éditeur Espaces 34. pour évoquer le genre.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "franceinfo-culture-7784e9e5",
+			"source_id": "franceinfo-culture",
+			"media": "franceinfo (Culture)",
+			"titre": "La jacket potato, reine des patates anglaises, de nouveau à la mode",
+			"url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-jacket-potato-reine-des-patates-anglaises-de-nouveau-a-la-mode_8304702.html#xtor=RSS-3-%5Bculture%5D",
+			"publie_le": "2026-11-28T14:10:27.000Z",
+			"resume": "Ce n’est pas qu’une simple pomme de terre en robe des champs, elle est fendue et garnie de tout ce qui peut être réconfortant. La jacket potato, vieille tradition culinaire anglaise, refait surface et est même au menu de restaurants étoilés.",
+			"langue": "fr",
+			"rubrique_suggeree": "culture",
+			"agence_origine": null
+		},
+		{
+			"id": "futura-sciences-5103d173",
+			"source_id": "futura-sciences",
+			"media": "Futura Sciences",
+			"titre": "D’étranges cheveux glacés découverts dans les bois ces jours-ci : ce n’est pas ce que vous croyez !",
+			"url": "https://www.futura-sciences.com/planete/actualites/meteorologie-etranges-cheveux-glaces-decouverts-bois-ces-jours-ci-ce-nest-pas-ce-vous-croyez-139711/#xtor%3DRSS-8",
+			"publie_le": "2026-11-28T14:08:39.000Z",
+			"resume": "Ces derniers jours, des promeneurs ont été surpris de découvrir de fins filaments blancs au sol. Leur apparence est pour le moins surprenante, mais leur origine est encore plus étonnante. Qu'est-ce qui se cache réellement derrière ce phénomène ?",
+			"langue": "fr",
+			"rubrique_suggeree": "technique",
+			"agence_origine": null
+		}
+	],
+	"groupes": [
+		{
+			"rubrique": "culture",
+			"titre": "Mike Love, cofondateur des Beach Boys, est mort à l’âge de 85 ans",
+			"article_ids": [
+				"lemonde-culture-a9f2a085",
+				"rfi-9c05e7c8",
+				"france24-2b55b09c",
+				"franceinfo-culture-fcb952c9",
+				"franceinfo-culture-ac9bbebd",
+				"franceinfo-une-0abdadab",
+				"franceinfo-culture-a39dd022",
+				"france24-6626bfb0",
+				"ouestfrance-eec869f1"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Législatives en Espagne: Sanchez dos au mur, la droite et l'extrême droite aux portes du pouvoir",
+			"article_ids": [
+				"rfi-444e3e75",
+				"lacroix-f8b6a09f",
+				"franceinfo-une-c5edd747",
+				"france24-465a83c0",
+				"france24-3a0d0ec3",
+				"franceinfo-une-355f590f",
+				"franceinfo-politique-678570a6"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Israël: Eisenkot invite Netanyahu à entamer de nouvelles négociations, une rencontre attendue dimanche",
+			"article_ids": [
+				"rfi-2a9691ae",
+				"france24-18460c61",
+				"lemonde-une-11b11f50",
+				"franceinfo-une-4ebaaef3",
+				"franceinfo-politique-25b25b3a",
+				"humanite-1065ff22"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+			"article_ids": [
+				"guardian-monde-2162f02b",
+				"aljazeera-61734535"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Why Spain's election is so important",
+			"article_ids": [
+				"bbc-monde-1af6f54f",
+				"guardian-monde-1cd49b99"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Huit pays, dont la France, appellent à des élections en Palestine \"au premier trimestre 2027\"",
+			"article_ids": [
+				"franceinfo-politique-619a2ccb",
+				"france24-336de487"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Le Kuomintang conserve la mairie de Taipei, malgré la virulente campagne du candidat anti-Chine",
+			"article_ids": [
+				"humanite-171241fa",
+				"lacroix-52709ed8"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Frayeur à Los Angeles après un séisme de magnitude 5",
+			"article_ids": [
+				"franceinfo-une-c9354c28",
+				"air-journal-9dff49bf"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "L’Iran aurait utilisé la technologie Starlink développée par Elon Musk pour frapper des bases américaines au Moyen-Orient",
+			"article_ids": [
+				"liberation-6c2176d2",
+				"aljazeera-3ab24310"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "La Russie subit des pertes vertigineuses dans la guerre en Ukraine",
+			"article_ids": [
+				"rfi-7cd1bd67",
+				"liberation-d39ac565"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Almost 25% of Tory voters will back Labour to block Reform, survey finds",
+			"article_ids": [
+				"guardian-monde-015b3467"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
+			"article_ids": [
+				"guardian-monde-b948b59b"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Présidentielle 2027 : \"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
+			"article_ids": [
+				"franceinfo-une-8f5eff34"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Législatives en Espagne: «Le taux de participation va déterminer l'issue de ce scrutin»",
+			"article_ids": [
+				"rfi-8d4aa51e"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "EN DIRECT, élections en Espagne : 45,7 % de participation à 14 heures, selon le ministère de l’intérieur",
+			"article_ids": [
+				"lemonde-une-281d5b5d"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+			"article_ids": [
+				"guardian-monde-10497bda"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+			"article_ids": [
+				"bbc-monde-ed7d5a59"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "🔴 Israël : Eisenkot met fin aux discussions avec Netanyahu, faute d’accord sur la formation d’un gouvernement",
+			"article_ids": [
+				"france24-341e0dbc"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, plus de 45 ans après son décès",
+			"article_ids": [
+				"franceinfo-politique-233c4854"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "\"Mon fils président\" : après \"À bicyclette !\", Mathias Mlekuz et Philippe Rebbot sont de retour sur les routes avec un jeune candidat à l'élection présidentielle",
+			"article_ids": [
+				"franceinfo-une-58c41ab4"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+			"article_ids": [
+				"aljazeera-89ef133f"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+			"article_ids": [
+				"aljazeera-c82c4e78"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
+			"article_ids": [
+				"guardian-monde-1f792f6b"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Le RN reste \"un parti refuge pour les identitaires\", selon le patron du Conseil représentatif des institutions juives de France",
+			"article_ids": [
+				"franceinfo-politique-c48ec693"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Violents affrontements, sept policiers blessés, une enquête ouverte... Ce que l'on sait de la manifestation contre le banquet du Canon français à Biarritz",
+			"article_ids": [
+				"franceinfo-politique-998d35c9"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Alexis Corbière appelle à une \"trêve générale\" à gauche \"jusqu'à la victoire totale\"",
+			"article_ids": [
+				"franceinfo-politique-69b4c33f"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen",
+			"article_ids": [
+				"franceinfo-politique-74bbd8ad"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Marine Le Pen appelle les jeunes militants du RN à \"ne jamais se présenter comme des victimes\"",
+			"article_ids": [
+				"franceinfo-politique-288f476b"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Une «inflation inévitable» : le prix des produits de l’alimentaire va encore augmenter, avertit le gouvernement",
+			"article_ids": [
+				"liberation-0fbec90c"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+			"article_ids": [
+				"guardian-monde-a38991a4"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
+			"article_ids": [
+				"aljazeera-533dfd58"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Irak: la lutte contre le trafic de pétrole accroît la pression sur Téhéran",
+			"article_ids": [
+				"rfi-d560628f"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Alexis Corbière appelle à une \"trêve générale\" à gauche \"jusqu'à la victoire totale\" en 2027",
+			"article_ids": [
+				"franceinfo-politique-bfdacb00"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Spaniards vote in general election with PM Sanchez in tight race",
+			"article_ids": [
+				"bbc-monde-7ec6bd70"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Soupçons de fuites au ministère de l'Intérieur : un proche de Marine Le Pen perquisitionné",
+			"article_ids": [
+				"franceinfo-politique-f88326fc"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Contre le RN, rien n’est joué : nos médias s’unissent face à l’extrême droite | ÇA IRA !",
+			"article_ids": [
+				"humanite-f72f0196"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Inde: examen sous tension d'un projet de redécoupage électoral du BJP au pouvoir",
+			"article_ids": [
+				"rfi-11b0f10c"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
+			"article_ids": [
+				"guardian-monde-0723acac"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
+			"article_ids": [
+				"guardian-monde-f4e7c523"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Équateur: les élections locales se tiennent dans un climat d'extrême violence",
+			"article_ids": [
+				"rfi-cd0840fc"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "«Un pur produit des chaînes d’info» : au RN, Julien Odoul, l’embarrassant porte-parole «qui n’a aucune ligne»",
+			"article_ids": [
+				"liberation-cb18ca66"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Retour en prison, peine aménageable, relaxe... Pour Nicolas Sarkozy, quatre scénarios avant la décision de la cour d'appel sur les soupçons de financement libyen lundi",
+			"article_ids": [
+				"franceinfo-politique-9ae33658"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "\"Echanges tronqués\", \"propos déformés\", \"méthodes staliniennes\"... On décrypte la défense de Jordan Bardella face aux accusations d'antisémitisme",
+			"article_ids": [
+				"franceinfo-politique-234e5855"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Attaques des politiques contre la presse : «Libération» n’est pas et ne sera jamais l’organe d’un parti",
+			"article_ids": [
+				"liberation-0938bb36"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "« Pourquoi on ne pourrait pas être de droite et aimer le punk ? » : comment David Lisnard a fait de la culture un outil de promotion politique",
+			"article_ids": [
+				"lemonde-une-64f1db3f"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "« Je n’aurais pas fait ce livre si je n’avais pas eu une forme de sympathie pour Emmanuel Macron » : Arthur Chevallier, chroniqueur bienveillant du président",
+			"article_ids": [
+				"lemonde-une-9ba1df09"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "En Gagaouzie, une élection à grand enjeu pour la Moldavie, pays candidat à l'UE",
+			"article_ids": [
+				"rfi-5380e17e"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Guinée-Bissau: la Cédéao exprime sa «profonde préoccupation» après le report des élections de deux ans",
+			"article_ids": [
+				"rfi-f441b26e"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+			"article_ids": [
+				"guardian-monde-b6ec5dd9"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Présidentielle 2027 : \"Jordan Bardella reste un atout précieux pour Marine Le Pen\"",
+			"article_ids": [
+				"france24-81e549c4"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Municipales en Afrique du Sud : le Democratic Alliance grand perdant des alliances",
+			"article_ids": [
+				"france24-78d4b96c"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "\"Si dénoncer des discriminations, c'est politique, oui nous sommes politiques\", répond la présidente du Planning familial à Marine Le Pen",
+			"article_ids": [
+				"franceinfo-politique-e41b53c0"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Emmanuelle Piet : \"la prescription n'a aucun sens pour les crimes sexuels\"",
+			"article_ids": [
+				"france24-604ad05c"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Le Canon français : \"Quand on veut diviser, on fait ce genre de choses\", estime Catherine Tricot, directrice de la revue Regards",
+			"article_ids": [
+				"franceinfo-politique-d2d1687c"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "En Albanie, des milliers de personnes manifestent contre le pouvoir, de nouveaux heurts avec la police",
+			"article_ids": [
+				"franceinfo-politique-b5660930"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Présidentielle 2027 : François Hollande prêt à se déclarer candidat ?",
+			"article_ids": [
+				"franceinfo-politique-1a68b659"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "5 euros par jour de prison : le Sénat vote pour taxer les détenus",
+			"article_ids": [
+				"liberation-241efc14"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "En Allemagne, un parti de gauche radicale approuve une collaboration ponctuelle avec l'extrême droite",
+			"article_ids": [
+				"franceinfo-politique-d1a9515f"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "École catholique de Vendée : Bruno Retailleau recrute-t-il ses collaborateurs à l’ICES de Philippe de Villiers ?",
+			"article_ids": [
+				"franceinfo-politique-6a6978b2"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "Mohammed VI, partenaire embarrassant de Teddy Riner",
+			"article_ids": [
+				"franceinfo-politique-e3a1f2c9"
+			]
+		},
+		{
+			"rubrique": "politique",
+			"titre": "« La présidentielle risque de tout faire basculer » : à Paris, la détermination des féministes à combattre l’extrême droite",
+			"article_ids": [
+				"humanite-6f0f126c"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Exposition : au Musée de l’homme, les drogues entre remèdes et poisons",
+			"article_ids": [
+				"lacroix-6af19207"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Christophe Blain : \"Blueberry, c'est mon doudou\"",
+			"article_ids": [
+				"franceinfo-culture-b4332e16"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "\"Mon fils président\" : après \"À bicyclette !\", Mathias Mlekuz et Philippe Rebbot sont de retour sur les routes avec un jeune candidat à l'élection présidentielle",
+			"article_ids": [
+				"franceinfo-culture-89e1e096"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "L’« humiliation » de Sanae Takaichi à Shenzhen illustre l’isolement diplomatique du Japon",
+			"article_ids": [
+				"lemonde-une-a8af7581"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Loa Mercury s’affranchit des genres avec son premier album « Big Bang » entre chanson française et trap",
+			"article_ids": [
+				"lemonde-une-b57f717f"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "\"Mission info\" : comment améliorer sa lecture ?",
+			"article_ids": [
+				"franceinfo-culture-57c41ba9"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Lounges d’hôtels, festivals, concerts en altitude… jour de fête à la montagne",
+			"article_ids": [
+				"lefigaro-une-8405a4b1"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "«Tout le monde est porteur de culture» : à Rennes, l’Association Trans Musicales abat les murs du son",
+			"article_ids": [
+				"liberation-597e1c8b"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "La recette de frango a passarinho d’Alessandra Montagne",
+			"article_ids": [
+				"liberation-407fed64"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Quintuplé pour le Sénégalais Abdallah Sima, héroïque avec Lens face à Angers",
+			"article_ids": [
+				"france24-b05436b4"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "« Démocratiser le mécénat, c’est permettre à un commerçant, à un cabinet d’avocats ou à une PME de soutenir un projet culturel qu’aucun ne financerait seul »",
+			"article_ids": [
+				"lemonde-culture-f1f2c833"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "\"Quand on a une place, on la garde\" : à Strasbourg, le combat pour les bonnes places sur les marchés de Noël",
+			"article_ids": [
+				"franceinfo-culture-efbd5836"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Autour de ses saisissantes broderies, Sandrine Torredemer invite six artistes à sa table \"Esmorzar\" installée à la Slow Galerie Luxembourg",
+			"article_ids": [
+				"franceinfo-culture-93188db7"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "\"Fatherland\" : le retour de Thomas Mann et de sa fille en Allemagne dans un road-movie déchirant du réalisateur polonais Pawel Pawlikowski avec Sandra Hüller",
+			"article_ids": [
+				"franceinfo-culture-255a1ffd"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "The Body : une pétition pour retirer la série de Netflix",
+			"article_ids": [
+				"franceinfo-culture-79d93066"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Appelez-moi Walt : spectacle intelligent sur l’ascension du créateur de Mickey",
+			"article_ids": [
+				"lefigaro-une-4b738049"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Entre désir et nostalgie: dans l’univers franco-tamoul de Pondichéry, avec la romancière Sunayana Panda",
+			"article_ids": [
+				"rfi-4ead1c1d"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Entreprises : les actionnaires peuvent-ils être acteurs de la transition écologique ?",
+			"article_ids": [
+				"lacroix-4694d826"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Le peintre Adrien Fregosi célébré par deux expositions poignantes, à Grenoble et à Sète",
+			"article_ids": [
+				"lemonde-culture-83714265"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "\"My Moon My Man\" : quand TikTok remet au goût du jour des anciens morceaux musicaux",
+			"article_ids": [
+				"franceinfo-culture-12323293"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "\"L'exception culturelle, quel avenir ?\" : questions sur l'ambition française pour la culture, avant la présidentielle",
+			"article_ids": [
+				"franceinfo-culture-315a5079"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Kanal à Bruxelles : dix expos pour des débuts plein pot",
+			"article_ids": [
+				"liberation-100c96bf"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "L'histoire oubliée des Lumières en Iran retracée dans un ouvrage salutaire par Stéphanie Roza et Amirpasha Tavakkoli",
+			"article_ids": [
+				"franceinfo-culture-a0ae5329"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Cinq podcasts sur la sexualité à glisser dans la playlist de votre adolescent",
+			"article_ids": [
+				"lemonde-culture-8ec3016e"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Noël Jamet, un « grand timide » devenu champion du monde incontesté du cri de cochon : « Ça sort tout seul, machinalement »",
+			"article_ids": [
+				"lemonde-culture-3b2e6317"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Marie-Antoinette : comment la reine la plus controversée de France est devenue une icône pop",
+			"article_ids": [
+				"franceinfo-culture-8f9c059c"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "La mort de Jean-Claude Vannier, un des plus imaginatifs arrangeurs et compositeurs des années 1960 et 1970",
+			"article_ids": [
+				"lemonde-culture-79f006d2"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Enriqué : \"J'ai été zappé pour une petite polémique stupide\"",
+			"article_ids": [
+				"franceinfo-culture-45db91b5"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Pomme chante à son tour ses 30 ans",
+			"article_ids": [
+				"franceinfo-culture-1a8f8ed9"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "\"Blade Runner 2099\" : un \"Blade Runner\" au féminin",
+			"article_ids": [
+				"franceinfo-culture-7165bd9e"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "« Being Heumann », sur Apple TV : l’incroyable combativité d’une activiste en fauteuil roulant",
+			"article_ids": [
+				"lemonde-culture-2ee336d0"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Avec « J’attends peu, j’aspire à beaucoup » au Théâtre 13 à Paris, la dystopie est une course d’endurance",
+			"article_ids": [
+				"lemonde-culture-c249a018"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "\"Je me maquillais beaucoup, je portais des vêtements fluo\" : les confidences de Sandrine Bonnaire",
+			"article_ids": [
+				"franceinfo-culture-58c836c1"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Ces musées où l’on devrait entrer avec un visage et ressortir avec un autre, par Emanuele Coccia",
+			"article_ids": [
+				"liberation-26395d09"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "Salon du livre de Montreuil : \"Avec le théâtre jeunesse, les enfants sont davantage impliqués dans la lecture\"",
+			"article_ids": [
+				"franceinfo-culture-41a919e3"
+			]
+		},
+		{
+			"rubrique": "culture",
+			"titre": "La jacket potato, reine des patates anglaises, de nouveau à la mode",
+			"article_ids": [
+				"franceinfo-culture-7784e9e5"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Air India renforce l’intégration opérationnelle avec Air India Express, sans fusionner les deux marques",
+			"article_ids": [
+				"air-journal-e97fdd33"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Le Vickers FAST4, un quadriplace hautes performances… aux ailes repliables !",
+			"article_ids": [
+				"aerobuzz-434d7279"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Korean Air accusée de discrimination homophobe : un couple de même sexe ne peut pas cumuler ses miles",
+			"article_ids": [
+				"air-journal-12394d84"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Devenir hôtesse de l’air ou steward : pourquoi l’anglais compte désormais plus que le certificat CCA",
+			"article_ids": [
+				"air-journal-52fec740"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Un corridor supersonique de 460 km à l’étude aux USA",
+			"article_ids": [
+				"aerobuzz-d6f342a5"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Sahara occidental : Ryanair épinglée pour avoir présenté Dakhla comme une « destination marocaine »",
+			"article_ids": [
+				"air-journal-4b3f4d09"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "SWISS embauche des hôtesses et stewards… six mois après avoir payé des départs volontaires",
+			"article_ids": [
+				"air-journal-9fe74024"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "American Airlines : deux Boeing 737-800 se percutent au sol à Washington-Ronald Reagan, un winglet arraché",
+			"article_ids": [
+				"air-journal-7ec92f70"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Le syndrome Potemkine",
+			"article_ids": [
+				"aerobuzz-9b88318e"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Maghreb : le Maroc devient le moteur du trafic aérien avec l’Europe, loin devant l’Algérie et la Tunisie",
+			"article_ids": [
+				"air-journal-d1c93548"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Aéroports de Paris : CGT et FO déposent un préavis de grève du 17 au 20 décembre, avant Noël",
+			"article_ids": [
+				"air-journal-1af2426c"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+			"article_ids": [
+				"nasa-0acca285"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Le 29 novembre 1923 dans le ciel : Raoul Pateras Pescara de Castelluccio signe un record",
+			"article_ids": [
+				"air-journal-5fbaa40d"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Le dernier nuage – Poétique du ciel #169",
+			"article_ids": [
+				"aerobuzz-a539d306"
+			]
+		},
+		{
+			"rubrique": "aero-spatial",
+			"titre": "Ryanair mise sur Noël en Belgique : 136 000 places supplémentaires malgré la récente réduction de son programme hivernal",
+			"article_ids": [
+				"air-journal-c23c1d97"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Les Suisses favorables à un assouplissement des règles encadrant les exportations d’armes",
+			"article_ids": [
+				"lemonde-une-7fc1add6"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+			"article_ids": [
+				"aljazeera-2e61b211"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Face à l’IA, Sibyle Veil, patronne de Radio France, appelle à « sauver le soldat Réel »",
+			"article_ids": [
+				"lacroix-eb5538f3"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Sudan’s disappeared: Displacement and detentions tear families apart",
+			"article_ids": [
+				"aljazeera-b0398090"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Philippines : Rodrigo Duterte, le «shérif» de la guerre antidrogue, dans le box des accusés à la CPI",
+			"article_ids": [
+				"liberation-c3796b4b"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "L’Ukraine commande des radars de surveillance aérienne Giraffe 1X à la Suède pour 450 millions d’euros",
+			"article_ids": [
+				"opex360-1b4ecb97"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "«Nous sommes prêts à une telle mesure» : Zelensky propose un cessez-le-feu sur la ligne de contact",
+			"article_ids": [
+				"lefigaro-une-3b1d58b2"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "La Direction générale de l’armement envisage d’utiliser des robots humanoïdes pour assurer la maintenance à bord des sous-marins",
+			"article_ids": [
+				"opex360-03afd71f"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Reconstruction: How America rewrote the end of slavery",
+			"article_ids": [
+				"aljazeera-42a16d6c"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Manille recherche des Philippins piégés par l’armée russe et envoyés combattre en Ukraine",
+			"article_ids": [
+				"liberation-94a86fb4"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Des Rafale dans le ciel de l’Alaska, un Etat américain aussi stratégique que vulnérable",
+			"article_ids": [
+				"liberation-059c7230"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+			"article_ids": [
+				"aljazeera-ec1e584e"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Le Pakistan déploie des troupes en Arabie saoudite, les Houthis menacent les ports du royaume",
+			"article_ids": [
+				"france24-dc2f91ba"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+			"article_ids": [
+				"aljazeera-7da30ccd"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky propose à nouveau d’arrêter les combats sur la ligne de front actuelle pour ouvrir des négociations",
+			"article_ids": [
+				"lemonde-une-88365366"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Saudi-led coalition strikes Houthi targets in Yemen",
+			"article_ids": [
+				"aljazeera-bec6f8e9"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Dans son refuge de la Madrague, « Brigitte Bardot écrivait tous les jours à son armée d’amis anonymes »",
+			"article_ids": [
+				"lefigaro-une-8e1dcfbf"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Manifestations féministes, tensions au Moyen-Orient, sommet européen : la semaine en images",
+			"article_ids": [
+				"france24-c3d3e824"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Profil des soldats tués, batailles les plus meurtrières... Ce que révèle la gigantesque fuite de données russes sur le bilan de la guerre en Ukraine",
+			"article_ids": [
+				"franceinfo-une-bd509e69"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "\"Echanges tronqués\", \"propos déformés\", \"méthodes staliniennes\"... On décrypte la défense de Jordan Bardella face aux accusations d'antisémitisme",
+			"article_ids": [
+				"franceinfo-une-deee2697"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Au Liban du Sud, Beyrouth tente d'empêcher Israël «d'effacer ses crimes»",
+			"article_ids": [
+				"rfi-8ec46746"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "En Alaska, la vie façon «Truman Show» dans une base militaire américaine",
+			"article_ids": [
+				"liberation-68d34dfe"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+			"article_ids": [
+				"guardian-monde-7c231f34"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+			"article_ids": [
+				"bbc-monde-7186a651"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Myanmar military airstrikes on wedding and market kill at least 30",
+			"article_ids": [
+				"guardian-monde-c4fa02f5"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Dozens killed in Myanmar military strikes on wedding venue and school",
+			"article_ids": [
+				"bbc-monde-2156ceea"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Ukraine : une étude témoigne de l’intensification du conflit avec Moscou",
+			"article_ids": [
+				"lacroix-57275f3a"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Deux employés de Médecins sans frontières tués par l’armée israélienne à Gaza",
+			"article_ids": [
+				"liberation-40617cf9"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "La Roumanie accélère l’achat de véhicules de combat d’infanterie KF-41 Lynx auprès de Rheinmetall",
+			"article_ids": [
+				"opex360-c4294756"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "«Made in Europe» : la Turquie, victime collatérale de la guerre commerciale entre Bruxelles et Pékin ?",
+			"article_ids": [
+				"liberation-b7ed6c0b"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Birmanie : une frappe aérienne sur un lieu de réception de mariage fait au moins 20 morts",
+			"article_ids": [
+				"liberation-de69dc0a"
+			]
+		},
+		{
+			"rubrique": "defense",
+			"titre": "Les cargos «Sparta II» et «Angara», dernières victimes en date de la bataille navale ukrainienne contre la Russie",
+			"article_ids": [
+				"liberation-78e7c484"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "« Filmer après Assad » sur Arte : le passé syrien face caméra",
+			"article_ids": [
+				"lacroix-b3deb9d4"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "\"En dessous de 5 degrés, on a 40 % d'autonomie en moins\" : quand nos batteries prennent froid",
+			"article_ids": [
+				"franceinfo-une-311198e7"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Ces cités que l’on croyait perdues : Polonnaruwa, la capitale oubliée des rois du Sri Lanka",
+			"article_ids": [
+				"futura-sciences-f7806893"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "« Une intelligence infinie » : pourquoi le grand rêve de la Silicon Valley de superintelligence artificielle se heurte aux lois de la physique",
+			"article_ids": [
+				"futura-sciences-bfc51a75"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Horlogerie : un nouveau siècle d’audace créative",
+			"article_ids": [
+				"lefigaro-une-fe721bf6"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "En 1971, un astronaute emporte des graines d'arbres autour de la Lune. De retour sur Terre, elles sont devenues des arbres plantés partout aux États-Unis",
+			"article_ids": [
+				"futura-sciences-d776dc38"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Sonam Wangchuk, l’homme qui marche sur les pas de Gandhi",
+			"article_ids": [
+				"lefigaro-une-7798041a"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "PMA : derrière le débat sur le diagnostic des embryons, un redoutable lobbying des industriels de la fertilité",
+			"article_ids": [
+				"lefigaro-une-9ff541c6"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Démence : ce complément vendu sans ordonnance contre l'arthrose inquiète les chercheurs",
+			"article_ids": [
+				"futura-sciences-b31a8d96"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Le paradoxe français : BYD, d’ennemie à sauveur de l’automobile nationale",
+			"article_ids": [
+				"numerama-d2fd5ce4"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "« Pas un outil, mais un successeur » : l’avertissement glaçant de Geoffrey Hinton, le parrain de l’IA",
+			"article_ids": [
+				"futura-sciences-72a97194"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Ce n'est plus 14 : après 60 ans, la tension visée par les nouvelles recommandations européennes est plus basse qu'avant",
+			"article_ids": [
+				"futura-sciences-0829c51c"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Vous avez des traces de moisissures chez vous ? Une vaste étude française révèle un risque pour votre santé",
+			"article_ids": [
+				"futura-sciences-9a754a0f"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Crise du diamant : pourquoi le Botswana et l’Angola convoitent-ils De Beers ?",
+			"article_ids": [
+				"france24-325ae33b"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "En 1717, un savant laisse un flacon près d’une fenêtre : ce qui se produit va ouvrir un chapitre décisif de l’histoire de la photographie",
+			"article_ids": [
+				"futura-sciences-6e9f6446"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Il est hospitalisé pour une crise d’absence : les médecins découvrent son estomac rempli de câbles électriques !",
+			"article_ids": [
+				"futura-sciences-88802741"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "16 ans après la marée noire, ce qui se passe dans les grands fonds du golfe du Mexique inquiète les scientifiques",
+			"article_ids": [
+				"futura-sciences-ed698e58"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Essai McLaren Artura : l’électrique en fait une meilleure supercar, mais la marque ne veut pas aller plus loin",
+			"article_ids": [
+				"numerama-b856f809"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Pendant 7 ans, un télescope observe une planète géante : en 2026, elle disparaît de ses mesures, et une autre planète serait responsable",
+			"article_ids": [
+				"futura-sciences-abe0bf72"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "Des chercheurs français inventent la machine à voir les organes en 4D",
+			"article_ids": [
+				"lacroix-55e531dc"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "D’immenses cercles de pierres révélés par des photographies aériennes en Arabie saoudite : personne ne sait qui les a construits et leur disposition intrigue les chercheurs",
+			"article_ids": [
+				"futura-sciences-d05fff68"
+			]
+		},
+		{
+			"rubrique": "technique",
+			"titre": "D’étranges cheveux glacés découverts dans les bois ces jours-ci : ce n’est pas ce que vous croyez !",
+			"article_ids": [
+				"futura-sciences-5103d173"
+			]
+		},
+		{
+			"rubrique": "ia",
+			"titre": "\"Je n'ai jamais vu ça\" : une péniche heurte un pont sur la Seine, à Paris",
+			"article_ids": [
+				"franceinfo-une-89452c73"
+			]
+		},
+		{
+			"rubrique": "ia",
+			"titre": "Who will reap the riches of the AI Gilded Age?",
+			"article_ids": [
+				"guardian-monde-2acd547e"
+			]
+		},
+		{
+			"rubrique": "ia",
+			"titre": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
+			"article_ids": [
+				"guardian-monde-ad018954"
+			]
+		},
+		{
+			"rubrique": "ia",
+			"titre": "Jensen Huang face au Congrès : le patron de Nvidia en passe de se faire secouer les puces",
+			"article_ids": [
+				"liberation-2508713c"
+			]
+		},
+		{
+			"rubrique": "ia",
+			"titre": "«J’ai été une terroriste» : au procès d’Emilie König, la violence et les remords de l’accusée",
+			"article_ids": [
+				"liberation-53b43a4f"
+			]
+		},
+		{
+			"rubrique": "ia",
+			"titre": "Le mathématicien qui parle à l'IA: Levent Alpöge, entre génie, audace et controverse",
+			"article_ids": [
+				"rfi-5fbe6e93"
+			]
+		},
+		{
+			"rubrique": "ia",
+			"titre": "\"Nvidia sans Jensen Huang, c'est comme les Bulls sans Michael Jordan\" : comment une crise de gouvernance dans le secteur de l'IA a fait trembler les marchés",
+			"article_ids": [
+				"franceinfo-une-5fc2f5e1"
+			]
+		},
+		{
+			"rubrique": "ia",
+			"titre": "Google halts 'illegal construction' of Belgian AI data centre",
+			"article_ids": [
+				"bbc-monde-ba3dbc58"
+			]
+		},
+		{
+			"rubrique": "ia",
+			"titre": "GTA 6 sur PC, Superintelligence et hypothèse de Riemann – le récap tech de la semaine",
+			"article_ids": [
+				"numerama-b065de8c"
+			]
+		}
+	]
+}
