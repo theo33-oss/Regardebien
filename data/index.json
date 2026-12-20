@@ -1,5 +1,5 @@
 {
-	"genere_le": "2026-12-19T19:05:00.355Z",
+	"genere_le": "2026-12-20T10:45:03.020Z",
 	"editions": [],
 	"collectes": [
 		{
@@ -296,6 +296,11 @@
 			"date": "2026-12-19",
 			"creneau": "17h",
 			"fichier": "raw/2026-12-19-17h.json"
+		},
+		{
+			"date": "2026-12-20",
+			"creneau": "07h",
+			"fichier": "raw/2026-12-20-07h.json"
 		}
 	]
 }
